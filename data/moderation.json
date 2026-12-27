@@ -1,0 +1,30 @@
+{
+  "1585571517297725562": {
+    "warnings": {},
+    "modNotes": {},
+    "reports": {},
+    "applications": {
+      "A2ZWR": {
+        "id": "A2ZWR",
+        "userId": "374106206454808586",
+        "userTag": "kye_park",
+        "availability": "23 24/7",
+        "experience": "หาความรู้",
+        "upvotes": [
+          "374106206454808586"
+        ],
+        "downvotes": [],
+        "status": "rejected",
+        "createdAt": "2026-12-25T00:54:37.899Z",
+        "reviewedBy": "kye_park"
+      }
+    },
+    "shifts": {
+      "active": {},
+      "totals": {
+        "374106206454808586": 1
+      }
+    },
+    "ticketRatings": []
+  }
+}

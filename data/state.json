@@ -1,0 +1,1133 @@
+{
+  "schemaVersion": 2,
+  "guilds": {
+    "1585571517297725562": {
+      "guildId": "1585571517297725562",
+      "roles": {
+        "staff": "1585582522400505988",
+        "gang": "1585582524225163358",
+        "selfRoles": {
+          "member": "1585582526343282788",
+          "gamer": "1585582528213819525",
+          "music": "1585582530826993696",
+          "news": "1585582532857036912"
+        },
+        "botStatusManager": "1586030019292045488"
+      },
+      "categories": {
+        "server_stats": "1585820871598149744",
+        "server": "1585820883610767511",
+        "important_thing": "1585820891420561561",
+        "roles": "1585820904133234699",
+        "exchange_activities": "1585820907643863282",
+        "ticket": "1585820917001355295",
+        "gang_zone": "1585820921883660328",
+        "general_chat": "1585820930087714906",
+        "vc_zone": "1585820938128203857",
+        "global_community": "1585820963507933234",
+        "room_zone": "1585820986132135936",
+        "nitro_zone": "1585821003924242634",
+        "staff": "1585821013495648366"
+      },
+      "channels": {
+        "stat_all": "1585820873649164378",
+        "stat_members": "1585820875511435315",
+        "stat_bots": "1585820877621043270",
+        "stat_channels": "1585820879361933353",
+        "stat_roles": "1585820881425268897",
+        "welcome": "1585820886030749756",
+        "invite": "1585820887959998565",
+        "goodbye": "1585820889818333257",
+        "announce": "1585820893798735932",
+        "partner": "1585820895715528875",
+        "banner": "1585820898143768757",
+        "link_promote": "1585820899893051513",
+        "extra_roles": "1585820902145130557",
+        "self_roles": "1585820906008092782",
+        "activity_exchange": "1585820909590024365",
+        "submit_proof": "1585820911465009193",
+        "role_save": "1585820915286024264",
+        "open_ticket": "1585820919463542955",
+        "gang_announce": "1585820923729289346",
+        "role_gang": "1585820925826437240",
+        "dark_gang": "1585820927978119278",
+        "chat_general": "1585820932700901497",
+        "staff_chat": "1585820934563172452",
+        "webhook_notify": "1585820936328712202",
+        "vc_music": "1585820940099653642",
+        "vc_1": "1585820941424926872",
+        "vc_2": "1585820943924596858",
+        "vc_3": "1585820948949377034",
+        "vc_4": "1585820951495319644",
+        "vc_5": "1585820955471511582",
+        "vc_6": "1585820957392642119",
+        "vc_7": "1585820959410225163",
+        "vc_8": "1585820961901387867",
+        "global_music": "1585820965156290610",
+        "global_vc_1": "1585820966968107130",
+        "global_vc_2": "1585820968670994524",
+        "global_vc_3": "1585820970533388308",
+        "global_vc_4": "1585820974899790036",
+        "global_vc_5": "1585820976850149410",
+        "global_vc_6": "1585820978951487528",
+        "global_vc_7": "1585820981945958503",
+        "global_vc_8": "1585820984227795117",
+        "room_control": "1585820988837203998",
+        "room_3_1": "1585820990699470948",
+        "room_3_2": "1585820992792559689",
+        "room_3_3": "1585820997091594352",
+        "room_3_4": "1585820999386013798",
+        "room_3_5": "1585821002275881092",
+        "logo_nitro": "1585821005840908409",
+        "logo_payment": "1585821007887728773",
+        "logo_delivery": "1585821009817239765",
+        "mod_logs": "1585821018960699512",
+        "ticket_logs": "1585821020881952930",
+        "bot_status_panel": "1586030138976378970"
+      },
+      "webhooks": {
+        "notifyUrl": "https://discord.com/api/webhooks/1585821023981404192/I3TrgSDdxMFdi5fpINYFzVbBSkv3kJvBF3GKMQ6FPXmb0giKr43GbMNEHnDiKcjeWEnz"
+      },
+      "tickets": {},
+      "roomOwners": {},
+      "modules": {
+        "welcome": {
+          "enabled": true,
+          "channelId": "1585820886030749756",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.223Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "anti_raid": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "spam_protection": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "intercept_logging": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "ability_summary": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "admin_management": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "shield_status": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "server_lockdown": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "verify": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820902145130557",
+          "messageIds": []
+        },
+        "role_save": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820915286024264",
+          "messageIds": []
+        },
+        "goodbye": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820889818333257",
+          "messageIds": []
+        },
+        "invite_tracker": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820887959998565",
+          "messageIds": []
+        },
+        "server_stats": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "activity_log": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "message_log": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "voice_log": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "role_log": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821018960699512",
+          "messageIds": []
+        },
+        "self_roles": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820906008092782",
+          "messageIds": []
+        },
+        "auto_role": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "ticket": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820919463542955",
+          "messageIds": []
+        },
+        "private_room": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820988837203998",
+          "messageIds": []
+        },
+        "announce": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820893798735932",
+          "messageIds": []
+        },
+        "webhook_notify": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820936328712202",
+          "messageIds": []
+        },
+        "poll": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820932700901497",
+          "messageIds": []
+        },
+        "suggestion": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820932700901497",
+          "messageIds": []
+        },
+        "giveaway": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820909590024365",
+          "messageIds": []
+        },
+        "partner": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820895715528875",
+          "messageIds": []
+        },
+        "banner_info": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820898143768757",
+          "messageIds": []
+        },
+        "gang_zone": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585820923729289346",
+          "messageIds": []
+        },
+        "admin_commands": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "server_setup": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "nitro_zone": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1585821005840908409",
+          "messageIds": []
+        },
+        "proof_exchange": {
+          "enabled": true,
+          "channelId": "1585820911465009193",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "order_queue": {
+          "enabled": true,
+          "channelId": "1585821009817239765",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "vouch_review": {
+          "enabled": true,
+          "channelId": "1585821009817239765",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "slip_invoice": {
+          "enabled": true,
+          "channelId": "1585821007887728773",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "referral_reward": {
+          "enabled": true,
+          "channelId": "1585820887959998565",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "leveling_xp": {
+          "enabled": true,
+          "channelId": "1585820932700901497",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "birthday_system": {
+          "enabled": true,
+          "channelId": "1585820932700901497",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "confession_box": {
+          "enabled": true,
+          "channelId": "1585820932700901497",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "qotd_system": {
+          "enabled": true,
+          "channelId": "1585820932700901497",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "config": {
+            "autoPostDaily": true
+          }
+        },
+        "starboard": {
+          "enabled": true,
+          "channelId": "1585820932700901497",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "lfg_party_finder": {
+          "enabled": true,
+          "channelId": "1585820932700901497",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "music_radio_player": {
+          "enabled": true,
+          "channelId": "1585820940099653642",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "media_only_channel": {
+          "enabled": true,
+          "channelId": "1585820898143768757",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "warn_system": {
+          "enabled": true,
+          "channelId": "1585821018960699512",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "context_report": {
+          "enabled": true,
+          "channelId": "1585820934563172452",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "ticket_categories": {
+          "enabled": true,
+          "channelId": "1585820919463542955",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "ticket_sla_rating": {
+          "enabled": true,
+          "channelId": "1585820934563172452",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "staff_application": {
+          "enabled": true,
+          "channelId": "1585820934563172452",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "auto_thread": {
+          "enabled": true,
+          "channelId": "1585820911465009193",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "social_feed_alerts": {
+          "enabled": true,
+          "channelId": "1585820893798735932",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "bot_health_monitor": {
+          "enabled": true,
+          "channelId": "1585820934563172452",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "anti_nuke": {
+          "enabled": true,
+          "channelId": "1585821018960699512",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "webhook_guard": {
+          "enabled": true,
+          "channelId": "1585821018960699512",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "word_link_filter": {
+          "enabled": true,
+          "channelId": "1585821018960699512",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "alt_detector": {
+          "enabled": true,
+          "channelId": "1585821018960699512",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "dashboard_auth": {
+          "enabled": true,
+          "config": {
+            "passcode": "12345"
+          },
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "captcha_verify": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "afk_mover": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "config": {
+            "afkChannelId": "",
+            "afkMinutes": 1
+          }
+        },
+        "economy_wallet": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "daily_streak": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "shop_store": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "custom_profile": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "achievement_badges": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "minigames_pack": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "gang_manager": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "gang_bank_points": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "gang_private_channels": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "temp_voice_lobby": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "voice_time_tracker": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "staff_shift_tracker": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "mod_notes": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "scheduled_messages": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "sticky_messages": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "auto_responder": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "config": {
+            "cooldownSeconds": 5
+          }
+        },
+        "temp_role_expiry": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "auto_backup_snapshot": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "multi_guild_support": {
+          "enabled": false,
+          "updatedAt": "2026-12-25T21:08:15.318Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "embed_builder_ui": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "data_retention_ttl": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "slowmode_auto": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "raid_panic_lock": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "bot_status": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard",
+          "channelId": "1586030138976378970",
+          "messageIds": []
+        },
+        "role_manager": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "message_cleanup": {
+          "enabled": true,
+          "config": {
+            "enabled": true,
+            "delayMinutes": 5
+          },
+          "updatedAt": "2026-12-25T21:02:34.225Z",
+          "updatedBy": "Web Dashboard"
+        }
+      },
+      "guildConfigs": {},
+      "lockdown": {
+        "active": false,
+        "savedOverwrites": {},
+        "deactivatedBy": "kye_park",
+        "deactivatedAt": "2026-12-25T17:26:10.491Z"
+      },
+      "panels": {
+        "shieldStatus": {
+          "channelId": "1585821911659581620",
+          "messageId": "1586030353686990860"
+        }
+      }
+    },
+    "1529032986547458179": {
+      "guildId": "1529032986547458179",
+      "roles": {
+        "staff": "1586110560188244078",
+        "gang": "1586110561756647516",
+        "botStatusManager": "1586110563870703626",
+        "selfRoles": {
+          "member": "1586110565691031742",
+          "gamer": "1586110566248882351",
+          "music": "1586110570669801532",
+          "news": "1586110572380946635"
+        }
+      },
+      "categories": {
+        "server_stats": "1586110574100480041",
+        "server": "1586110591590731856",
+        "important_thing": "1586110598800875651",
+        "roles": "1586110611753013270",
+        "exchange_activities": "1586110616089788677",
+        "ticket": "1586110626055331862",
+        "gang_zone": "1586110630555816027",
+        "general_chat": "1586110640983113911",
+        "vc_zone": "1586110650957172869",
+        "global_community": "1586110673987960882",
+        "room_zone": "1586110696679149631",
+        "nitro_zone": "1586110721119228058",
+        "staff": "1586110728845140079"
+      },
+      "channels": {
+        "stat_all": "1586110576864657502",
+        "stat_members": "1586110582699069462",
+        "stat_bots": "1586110586159370250",
+        "stat_channels": "1586110587987955763",
+        "stat_roles": "1586110589699366974",
+        "welcome": "1586110593360724180",
+        "invite": "1586110595042906242",
+        "goodbye": "1586110596867297433",
+        "announce": "1586110601212596266",
+        "partner": "1586110604467249162",
+        "banner": "1586110606421917777",
+        "link_promote": "1586110608384983262",
+        "extra_roles": "1586110610331148349",
+        "self_roles": "1586110613833388195",
+        "activity_exchange": "1586110618081951754",
+        "submit_proof": "1586110622045573150",
+        "role_save": "1586110623891324968",
+        "open_ticket": "1586110628513452145",
+        "gang_announce": "1586110634737795163",
+        "role_gang": "1586110637342199869",
+        "dark_gang": "1586110639166980118",
+        "chat_general": "1586110643553964083",
+        "staff_chat": "1586110646414614718",
+        "webhook_notify": "1586110648469950654",
+        "vc_music": "1586110654300028948",
+        "vc_1": "1586110655768039508",
+        "vc_2": "1586110658154467341",
+        "vc_3": "1586110660004020484",
+        "vc_4": "1586110662445113526",
+        "vc_5": "1586110665897021510",
+        "vc_6": "1586110667818139689",
+        "vc_7": "1586110669676216351",
+        "vc_8": "1586110671341359234",
+        "global_music": "1586110676294959114",
+        "global_vc_1": "1586110678719139901",
+        "global_vc_2": "1586110680644460584",
+        "global_vc_3": "1586110683123163187",
+        "global_vc_4": "1586110684695896098",
+        "global_vc_5": "1586110687086649344",
+        "global_vc_6": "1586110691113308271",
+        "global_vc_7": "1586110692983971902",
+        "global_vc_8": "1586110694904832131",
+        "room_control": "1586110700411944960",
+        "room_3_1": "1586110710759297104",
+        "room_3_2": "1586110712902582478",
+        "room_3_3": "1586110715343798292",
+        "room_3_4": "1586110717545939087",
+        "room_3_5": "1586110719659868261",
+        "logo_nitro": "1586110723216510977",
+        "logo_payment": "1586110725284302848",
+        "logo_delivery": "1586110727096246435",
+        "mod_logs": "1586110732372803624",
+        "bot_status_panel": "1586110735082332181",
+        "ticket_logs": "1586110741503545415"
+      },
+      "webhooks": {
+        "notifyUrl": "https://discord.com/api/webhooks/1586110745224159342/dQpa4mvdn4LMyQ6lv1mgbJaSnFj3HgsprvV1ipDN_eLIN4laSTEMh8fdXdMbnfXgbVZD"
+      },
+      "tickets": {},
+      "roomOwners": {},
+      "modules": {
+        "welcome": {
+          "enabled": true,
+          "channelId": "1586110593360724180",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "goodbye": {
+          "enabled": true,
+          "channelId": "1586110596867297433",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "invite_tracker": {
+          "enabled": true,
+          "channelId": "1586110595042906242",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "verify": {
+          "enabled": false,
+          "channelId": "1586110610331148349",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "activity_log": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "message_log": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "voice_log": {
+          "enabled": false,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "role_log": {
+          "enabled": false,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T21:03:11.271Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "self_roles": {
+          "enabled": true,
+          "channelId": "1586110613833388195",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "role_save": {
+          "enabled": true,
+          "channelId": "1586110623891324968",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "ticket": {
+          "enabled": true,
+          "channelId": "1586110628513452145",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "private_room": {
+          "enabled": true,
+          "channelId": "1586110700411944960",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "announce": {
+          "enabled": true,
+          "channelId": "1586110601212596266",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "webhook_notify": {
+          "enabled": true,
+          "channelId": "1586110648469950654",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "poll": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "suggestion": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "giveaway": {
+          "enabled": false,
+          "channelId": "1586110618081951754",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "partner": {
+          "enabled": true,
+          "channelId": "1586110604467249162",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "banner_info": {
+          "enabled": true,
+          "channelId": "1586110606421917777",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "gang_zone": {
+          "enabled": true,
+          "channelId": "1586110634737795163",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "nitro_zone": {
+          "enabled": true,
+          "channelId": "1586110723216510977",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "proof_exchange": {
+          "enabled": true,
+          "channelId": "1586110622045573150",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "order_queue": {
+          "enabled": true,
+          "channelId": "1586110727096246435",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "vouch_review": {
+          "enabled": true,
+          "channelId": "1586110727096246435",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "slip_invoice": {
+          "enabled": true,
+          "channelId": "1586110725284302848",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "referral_reward": {
+          "enabled": true,
+          "channelId": "1586110595042906242",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "leveling_xp": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "birthday_system": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "confession_box": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "qotd_system": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "starboard": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "lfg_party_finder": {
+          "enabled": true,
+          "channelId": "1586110643553964083",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "music_radio_player": {
+          "enabled": true,
+          "channelId": "1586110654300028948",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "media_only_channel": {
+          "enabled": false,
+          "channelId": "1586110606421917777",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "warn_system": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "context_report": {
+          "enabled": true,
+          "channelId": "1586110735082332181",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "ticket_categories": {
+          "enabled": true,
+          "channelId": "1586110628513452145",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "ticket_sla_rating": {
+          "enabled": true,
+          "channelId": "1586110646414614718",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "staff_application": {
+          "enabled": true,
+          "channelId": "1586110646414614718",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "auto_thread": {
+          "enabled": false,
+          "channelId": "1586110622045573150",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "social_feed_alerts": {
+          "enabled": true,
+          "channelId": "1586110601212596266",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "bot_health_monitor": {
+          "enabled": true,
+          "channelId": "1586110646414614718",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "bot_status": {
+          "enabled": false,
+          "channelId": "1586110735082332181",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "intercept_logging": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "shield_status": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "server_lockdown": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "ability_summary": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "anti_nuke": {
+          "enabled": false,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "webhook_guard": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "word_link_filter": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "alt_detector": {
+          "enabled": true,
+          "channelId": "1586110732372803624",
+          "messageIds": [],
+          "updatedAt": "2026-12-25T19:57:51.455Z",
+          "updatedBy": "Auto-Setup"
+        },
+        "captcha_verify": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:03:43.175Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "multi_guild_support": {
+          "enabled": true,
+          "updatedAt": "2026-12-25T21:07:44.267Z",
+          "updatedBy": "Web Dashboard"
+        },
+        "message_cleanup": {
+          "enabled": true,
+          "config": {
+            "enabled": true,
+            "delayMinutes": 1
+          },
+          "updatedAt": "2026-12-25T21:06:22.485Z",
+          "updatedBy": "Web Dashboard"
+        }
+      },
+      "guildConfigs": {},
+      "lockdown": {
+        "active": false,
+        "savedOverwrites": {}
+      }
+    }
+  },
+  "guildConfigs": {}
+}

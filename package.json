@@ -1,0 +1,22 @@
+{
+  "name": "discord-server-manager",
+  "version": "1.0.0",
+  "description": "Discord server builder and manager using discord.js v14 (ESM)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/launcher.js",
+    "setup": "node src/index.js --setup",
+    "check": "node --check src/botProfiles.js && node --check src/launcher.js && node --check src/index.js && node --check src/config.js && node --check src/db/sqlite.js && node --check src/storage.js && node --check src/setupServer.js && node --check src/stats.js && node --check src/inviteTracker.js && node --check src/interactions.js && node --check src/commands.js && node --check src/modules/registry.js && node --check src/modules/plugAndPlay.js && node --check src/modules/controlPanel.js && node --check src/modules/core/index.js && node --check src/modules/core/extendedModules.js && node --check src/modules/core/panels.js && node --check src/modules/core/singleMessage.js && node --check src/modules/core/interactiveFeatures.js && node --check src/modules/features/economy.js && node --check src/modules/features/community.js && node --check src/modules/features/gang.js && node --check src/modules/features/voiceMedia.js && node --check src/modules/features/musicPlayer.js && node --check src/modules/features/messageCleanup.js && node --check src/modules/features/staffMod.js && node --check src/modules/features/automation.js && node --check src/modules/features/infra.js && node --check src/modules/features/botPresence.js && node --check src/modules/features/botPresencePanel.js && node --check src/modules/features/roleManager.js && node --check src/modules/features/setupWizard.js && node --check src/modules/features/openSourceShare.js && node --check src/modules/features/maintenance.js && node --check src/modules/features/channelGuard.js && node --check src/modules/features/serverScanner.js && node --check src/modules/features/masterToken.js && node --check src/modules/features/systemChangelog.js && node --check tests/modules.test.js && node --check tests/features.test.js && node --check src/modules/shield/index.js && node --check src/modules/shield/raidShield.js && node --check src/modules/shield/advancedShield.js && node --check src/modules/shield/securityHardening.js && node --check src/dashboard/auth.js && node --check src/dashboard/server.js && node --check src/dashboard/public/app.js && node --check examples/discord-oauth/server.js",
+    "test": "node --test --test-concurrency=1 tests/modules.test.js tests/features.test.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "@distube/ytdl-core": "^5.2.3",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "ffmpeg-static": "^5.3.0",
+    "libsodium-wrappers": "^0.9.0",
+    "opusscript": "^0.0.8"
+  }
+}
