@@ -1499,9 +1499,9 @@ export function startDashboardServer({
     });
   });
 
-  server.listen(port, '127.0.0.1', () => {
+  server.listen(port, '0.0.0.0', () => {
     const profile = getBotProfile(process.env.BOT_PROFILE || ENV.botProfile);
-    console.log(`🌐 Yume Network Web Dashboard [${profile.shortName}] เปิดแล้วที่ http://127.0.0.1:${port}`);
+    console.log(`🌐 Yume Network Web Dashboard [${profile.shortName}] เปิดแล้วที่ http://0.0.0.0:${port}`);
   });
 
   return server;
