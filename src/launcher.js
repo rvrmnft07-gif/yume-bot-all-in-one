@@ -445,9 +445,9 @@ if (isMain) {
   console.log('╚════════════════════════════════════════════════════════════╝');
 
   const autoStart = process.argv.includes('--auto') || process.env.YUME_AUTO_START === '1';
-  if (autoStart) {
-    void startBot();
-  } else {
-    showPrompt();
-  }
+ startBot().then(() => {
+    if (autoStart) {
+      console.log('🔹 เปิดใช้งานโหมด Auto Start: บอทจะเริ่มทำงานทันทีหลังโหลดเสร็จ');
+    }
+  });
 }
