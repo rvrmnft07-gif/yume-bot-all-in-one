@@ -1,0 +1,1021 @@
+{
+  "polls": {
+    "1585905145776967691": {
+      "question": "คืออะไร",
+      "choices": [
+        "กบ",
+        "ไก่",
+        "นก"
+      ],
+      "votes": {
+        "0": [
+          "374106206454808586"
+        ],
+        "1": [],
+        "2": []
+      },
+      "closed": true,
+      "authorId": "374106206454808586",
+      "authorTag": "kye_park",
+      "createdAt": "2026-12-25T06:20:51.779Z",
+      "closedBy": "kye_park",
+      "closedAt": "2026-12-25T06:21:28.671Z"
+    }
+  },
+  "suggestions": {},
+  "giveaways": {},
+  "auditLogs": [
+    {
+      "id": "1798232895487-z2078",
+      "ts": "2026-12-25T21:08:15.487Z",
+      "type": "toggle",
+      "moduleId": "multi_guild_support",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบรองรับหลายเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798232864357-5ts58",
+      "ts": "2026-12-25T21:07:44.357Z",
+      "type": "toggle",
+      "moduleId": "multi_guild_support",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบรองรับหลายเซิร์ฟเวอร์",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798232782827-0mxcd",
+      "ts": "2026-12-25T21:06:22.828Z",
+      "type": "config",
+      "moduleId": "message_cleanup",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบลบข้อความตอบกลับอัตโนมัติ",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798232712198-mf7xw",
+      "ts": "2026-12-25T21:05:12.198Z",
+      "type": "toggle",
+      "moduleId": "multi_guild_support",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบรองรับหลายเซิร์ฟเวอร์",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798232623242-5euvt",
+      "ts": "2026-12-25T21:03:43.242Z",
+      "type": "toggle",
+      "moduleId": "captcha_verify",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798232591370-h8v9t",
+      "ts": "2026-12-25T21:03:11.370Z",
+      "type": "toggle",
+      "moduleId": "role_log",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบบันทึกการเปลี่ยนยศ",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798232582769-xe390",
+      "ts": "2026-12-25T21:03:02.769Z",
+      "type": "toggle",
+      "moduleId": "role_log",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบบันทึกการเปลี่ยนยศ",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798232554704-pws6y",
+      "ts": "2026-12-25T21:02:34.704Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "เปิด (all) จำนวน 86 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798232328227-6d7zt",
+      "ts": "2026-12-25T20:58:48.227Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "ปิด (all) จำนวน 86 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798231965409-kwtgs",
+      "ts": "2026-12-25T20:52:45.409Z",
+      "type": "toggle",
+      "moduleId": "dashboard_auth",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบยืนยันตัวตน Web Dashboard",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798228235154-7u4g6",
+      "ts": "2026-12-25T19:50:35.154Z",
+      "type": "sync",
+      "actor": "kye_park",
+      "detail": "ซิงค์ห้องค่าเริ่มต้นอัตโนมัติ (0 โมดูล)",
+      "guildId": "1529032986547458179"
+    },
+    {
+      "id": "1798225242698-zkz7u",
+      "ts": "2026-12-25T19:00:42.698Z",
+      "type": "config",
+      "moduleId": "message_cleanup",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบลบข้อความตอบกลับอัตโนมัติ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798221015499-v9fjl",
+      "ts": "2026-12-25T17:50:15.499Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "เปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219585117-dvr2r",
+      "ts": "2026-12-25T17:26:25.117Z",
+      "type": "unlock",
+      "moduleId": "server_lockdown",
+      "actor": "kye_park",
+      "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (29 ห้อง)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219517480-05cn4",
+      "ts": "2026-12-25T17:25:17.480Z",
+      "type": "lockdown",
+      "moduleId": "server_lockdown",
+      "actor": "kye_park",
+      "detail": "เปิดโหมด Lockdown (29 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219479044-kgccr",
+      "ts": "2026-12-25T17:24:39.044Z",
+      "type": "toggle",
+      "moduleId": "ability_summary",
+      "actor": "kye_park",
+      "detail": "เปิด หน้าสรุปความสามารถ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219476936-f30ok",
+      "ts": "2026-12-25T17:24:36.936Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219475242-6xe92",
+      "ts": "2026-12-25T17:24:35.242Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219473037-184l7",
+      "ts": "2026-12-25T17:24:33.037Z",
+      "type": "toggle",
+      "moduleId": "spam_protection",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบป้องกันสแปม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219429075-4pw6o",
+      "ts": "2026-12-25T17:23:49.075Z",
+      "type": "toggle",
+      "moduleId": "raid_panic_lock",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219413647-ynasr",
+      "ts": "2026-12-25T17:23:33.649Z",
+      "type": "toggle",
+      "moduleId": "captcha_verify",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219407496-55v6b",
+      "ts": "2026-12-25T17:23:27.496Z",
+      "type": "toggle",
+      "moduleId": "alt_detector",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219405108-bhvei",
+      "ts": "2026-12-25T17:23:25.108Z",
+      "type": "toggle",
+      "moduleId": "slowmode_auto",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบ Dynamic Auto-Slowmode",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219392081-fgjhc",
+      "ts": "2026-12-25T17:23:12.081Z",
+      "type": "toggle",
+      "moduleId": "slowmode_auto",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบ Dynamic Auto-Slowmode",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219389980-6nb10",
+      "ts": "2026-12-25T17:23:09.980Z",
+      "type": "toggle",
+      "moduleId": "raid_panic_lock",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219388021-2tkgd",
+      "ts": "2026-12-25T17:23:08.021Z",
+      "type": "toggle",
+      "moduleId": "captcha_verify",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219385973-200ti",
+      "ts": "2026-12-25T17:23:05.973Z",
+      "type": "toggle",
+      "moduleId": "alt_detector",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219383686-wcwv5",
+      "ts": "2026-12-25T17:23:03.686Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219381749-nu4l0",
+      "ts": "2026-12-25T17:23:01.749Z",
+      "type": "toggle",
+      "moduleId": "spam_protection",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบป้องกันสแปม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219379526-gtf8k",
+      "ts": "2026-12-25T17:22:59.526Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219377297-lfltd",
+      "ts": "2026-12-25T17:22:57.297Z",
+      "type": "toggle",
+      "moduleId": "ability_summary",
+      "actor": "kye_park",
+      "detail": "ปิด หน้าสรุปความสามารถ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219372445-bvcb1",
+      "ts": "2026-12-25T17:22:52.445Z",
+      "type": "toggle",
+      "moduleId": "word_link_filter",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219370247-18lhn",
+      "ts": "2026-12-25T17:22:50.247Z",
+      "type": "toggle",
+      "moduleId": "word_link_filter",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219361592-f6soc",
+      "ts": "2026-12-25T17:22:41.592Z",
+      "type": "toggle",
+      "moduleId": "raid_panic_lock",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219355715-4plwl",
+      "ts": "2026-12-25T17:22:35.715Z",
+      "type": "toggle",
+      "moduleId": "slowmode_auto",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบ Dynamic Auto-Slowmode",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219349578-8mv2u",
+      "ts": "2026-12-25T17:22:29.578Z",
+      "type": "toggle",
+      "moduleId": "alt_detector",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219344384-rpd04",
+      "ts": "2026-12-25T17:22:24.384Z",
+      "type": "toggle",
+      "moduleId": "captcha_verify",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219336893-xhcek",
+      "ts": "2026-12-25T17:22:16.893Z",
+      "type": "toggle",
+      "moduleId": "word_link_filter",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219332102-pb70r",
+      "ts": "2026-12-25T17:22:12.102Z",
+      "type": "toggle",
+      "moduleId": "webhook_guard",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบเฝ้าระวัง Webhook แปลกปลอม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219326151-4sctm",
+      "ts": "2026-12-25T17:22:06.151Z",
+      "type": "toggle",
+      "moduleId": "anti_nuke",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219318801-q292h",
+      "ts": "2026-12-25T17:21:58.801Z",
+      "type": "toggle",
+      "moduleId": "ability_summary",
+      "actor": "Web Dashboard",
+      "detail": "เปิด หน้าสรุปความสามารถ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219314144-fj7i1",
+      "ts": "2026-12-25T17:21:54.144Z",
+      "type": "toggle",
+      "moduleId": "admin_management",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบเฝ้าระวังแอดมิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219306730-l7p65",
+      "ts": "2026-12-25T17:21:46.730Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219300824-7nd8x",
+      "ts": "2026-12-25T17:21:40.824Z",
+      "type": "toggle",
+      "moduleId": "intercept_logging",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบห้องดักแชท",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219295147-ce6bf",
+      "ts": "2026-12-25T17:21:35.147Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219289342-quegx",
+      "ts": "2026-12-25T17:21:29.342Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219286716-l4qha",
+      "ts": "2026-12-25T17:21:26.716Z",
+      "type": "toggle",
+      "moduleId": "spam_protection",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันสแปม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219277065-6yug2",
+      "ts": "2026-12-25T17:21:17.065Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "ปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219272453-tytz6",
+      "ts": "2026-12-25T17:21:12.453Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "เปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219268234-9vyj2",
+      "ts": "2026-12-25T17:21:08.234Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "ปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219259658-bzrdj",
+      "ts": "2026-12-25T17:20:59.658Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219253341-swosm",
+      "ts": "2026-12-25T17:20:53.341Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219248113-jh34x",
+      "ts": "2026-12-25T17:20:48.113Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219244702-w3rjd",
+      "ts": "2026-12-25T17:20:44.702Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219242718-w6xdh",
+      "ts": "2026-12-25T17:20:42.718Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219240695-w6brj",
+      "ts": "2026-12-25T17:20:40.695Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219222286-0gn0e",
+      "ts": "2026-12-25T17:20:22.286Z",
+      "type": "plug",
+      "moduleId": "welcome",
+      "actor": "Web Dashboard",
+      "detail": "เชื่อมโยง ระบบต้อนรับสมาชิก → #╭👋・welcome",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798219210340-p90l7",
+      "ts": "2026-12-25T17:20:10.340Z",
+      "type": "unplug",
+      "moduleId": "welcome",
+      "actor": "Web Dashboard",
+      "detail": "ถอดการเชื่อมต่อ ระบบต้อนรับสมาชิก (ลบข้อความบอท 0 รายการ)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798212645427-t8g7w",
+      "ts": "2026-12-25T15:30:45.427Z",
+      "type": "config",
+      "moduleId": "auto_responder",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบตอบกลับอัตโนมัติ (FAQ)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798210736695-oddp5",
+      "ts": "2026-12-25T14:58:56.695Z",
+      "type": "sync",
+      "actor": "Web Dashboard",
+      "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209850106-wfawt",
+      "ts": "2026-12-25T14:44:10.106Z",
+      "type": "unlock",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (29 ห้อง)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209793522-fucrf",
+      "ts": "2026-12-25T14:43:13.522Z",
+      "type": "lockdown",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "เปิดโหมด Lockdown (29 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209760951-gvp9t",
+      "ts": "2026-12-25T14:42:40.951Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "เปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209747459-94ggz",
+      "ts": "2026-12-25T14:42:27.459Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209747090-xciqg",
+      "ts": "2026-12-25T14:42:27.090Z",
+      "type": "toggle",
+      "moduleId": "intercept_logging",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบห้องดักแชท",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209746226-7ck2v",
+      "ts": "2026-12-25T14:42:26.226Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209740019-gqa35",
+      "ts": "2026-12-25T14:42:20.019Z",
+      "type": "toggle",
+      "moduleId": "slowmode_auto",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบ Dynamic Auto-Slowmode",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209738561-7sa0m",
+      "ts": "2026-12-25T14:42:18.561Z",
+      "type": "toggle",
+      "moduleId": "raid_panic_lock",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209734447-6esrp",
+      "ts": "2026-12-25T14:42:14.447Z",
+      "type": "toggle",
+      "moduleId": "ability_summary",
+      "actor": "Web Dashboard",
+      "detail": "ปิด หน้าสรุปความสามารถ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209733979-epagw",
+      "ts": "2026-12-25T14:42:13.979Z",
+      "type": "toggle",
+      "moduleId": "word_link_filter",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209731094-1jyxq",
+      "ts": "2026-12-25T14:42:11.094Z",
+      "type": "toggle",
+      "moduleId": "webhook_guard",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบเฝ้าระวัง Webhook แปลกปลอม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209730225-535la",
+      "ts": "2026-12-25T14:42:10.225Z",
+      "type": "toggle",
+      "moduleId": "alt_detector",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209729061-5zp5w",
+      "ts": "2026-12-25T14:42:09.061Z",
+      "type": "toggle",
+      "moduleId": "captcha_verify",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209727880-9t7vy",
+      "ts": "2026-12-25T14:42:07.880Z",
+      "type": "toggle",
+      "moduleId": "anti_nuke",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209723154-w6v61",
+      "ts": "2026-12-25T14:42:03.154Z",
+      "type": "toggle",
+      "moduleId": "admin_management",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบเฝ้าระวังแอดมิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209722239-nwu8i",
+      "ts": "2026-12-25T14:42:02.239Z",
+      "type": "toggle",
+      "moduleId": "spam_protection",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันสแปม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209720840-0snrr",
+      "ts": "2026-12-25T14:42:00.840Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209703090-elxbw",
+      "ts": "2026-12-25T14:41:43.090Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "เปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209698394-9d3jk",
+      "ts": "2026-12-25T14:41:38.394Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "ปิด (all) จำนวน 85 ระบบ",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209682607-sfrf5",
+      "ts": "2026-12-25T14:41:22.607Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209680247-9ps7c",
+      "ts": "2026-12-25T14:41:20.247Z",
+      "type": "toggle",
+      "moduleId": "webhook_guard",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบเฝ้าระวัง Webhook แปลกปลอม",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209678040-9lh4j",
+      "ts": "2026-12-25T14:41:18.040Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209675134-ky7bq",
+      "ts": "2026-12-25T14:41:15.134Z",
+      "type": "toggle",
+      "moduleId": "anti_nuke",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209670983-os76m",
+      "ts": "2026-12-25T14:41:10.983Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209668410-ioe9p",
+      "ts": "2026-12-25T14:41:08.410Z",
+      "type": "toggle",
+      "moduleId": "admin_management",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบเฝ้าระวังแอดมิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209664152-dwrj4",
+      "ts": "2026-12-25T14:41:04.152Z",
+      "type": "toggle",
+      "moduleId": "admin_management",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบเฝ้าระวังแอดมิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209662754-q24yr",
+      "ts": "2026-12-25T14:41:02.754Z",
+      "type": "toggle",
+      "moduleId": "admin_management",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบเฝ้าระวังแอดมิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209661919-ljbt4",
+      "ts": "2026-12-25T14:41:01.919Z",
+      "type": "toggle",
+      "moduleId": "admin_management",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบเฝ้าระวังแอดมิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209572415-twkxd",
+      "ts": "2026-12-25T14:39:32.415Z",
+      "type": "toggle",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209562139-83ld4",
+      "ts": "2026-12-25T14:39:22.139Z",
+      "type": "toggle",
+      "moduleId": "intercept_logging",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบห้องดักแชท",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209556065-colqn",
+      "ts": "2026-12-25T14:39:16.065Z",
+      "type": "toggle",
+      "moduleId": "anti_nuke",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209554220-wz2e6",
+      "ts": "2026-12-25T14:39:14.220Z",
+      "type": "toggle",
+      "moduleId": "anti_nuke",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209522655-38v9j",
+      "ts": "2026-12-25T14:38:42.655Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798209519439-9kjxl",
+      "ts": "2026-12-25T14:38:39.439Z",
+      "type": "toggle",
+      "moduleId": "shield_status",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+      "guildId": "1585571517297725562"
+    },
+    {
+      "id": "1798207747141-6nf0b",
+      "ts": "2026-12-25T14:09:07.141Z",
+      "type": "toggle",
+      "moduleId": "intercept_logging",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบห้องดักแชท"
+    },
+    {
+      "id": "1798207735935-c8fzu",
+      "ts": "2026-12-25T14:08:55.935Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์"
+    },
+    {
+      "id": "1798207712458-tf8fj",
+      "ts": "2026-12-25T14:08:32.458Z",
+      "type": "toggle",
+      "moduleId": "anti_raid",
+      "actor": "Web Dashboard",
+      "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์"
+    },
+    {
+      "id": "1798207677430-kzdhw",
+      "ts": "2026-12-25T14:07:57.430Z",
+      "type": "toggle",
+      "moduleId": "spam_protection",
+      "actor": "kye_park",
+      "detail": "เปิด ระบบป้องกันสแปม"
+    },
+    {
+      "id": "1798207670878-f7kw3",
+      "ts": "2026-12-25T14:07:50.878Z",
+      "type": "toggle",
+      "moduleId": "spam_protection",
+      "actor": "kye_park",
+      "detail": "ปิด ระบบป้องกันสแปม"
+    },
+    {
+      "id": "1798202375748-jh30v",
+      "ts": "2026-12-25T12:39:35.748Z",
+      "type": "toggle",
+      "moduleId": "bot_status",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบสถานะและการ์ดแสดงผลบอต"
+    },
+    {
+      "id": "1798166874956-d969q",
+      "ts": "2026-12-25T02:47:54.956Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "เปิด (all) จำนวน 83 ระบบ"
+    },
+    {
+      "id": "1798166842077-s2ku3",
+      "ts": "2026-12-25T02:47:22.077Z",
+      "type": "sync",
+      "actor": "Web Dashboard",
+      "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)"
+    },
+    {
+      "id": "1798166798398-wbjhm",
+      "ts": "2026-12-25T02:46:38.398Z",
+      "type": "unlock",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (28 ห้อง)"
+    },
+    {
+      "id": "1798166798041-vo6z7",
+      "ts": "2026-12-25T02:46:38.041Z",
+      "type": "unlock",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (28 ห้อง)"
+    },
+    {
+      "id": "1798166688282-lz4ct",
+      "ts": "2026-12-25T02:44:48.282Z",
+      "type": "bulk",
+      "actor": "Web Dashboard",
+      "detail": "ปิด (all) จำนวน 83 ระบบ"
+    },
+    {
+      "id": "1798166665274-q0hov",
+      "ts": "2026-12-25T02:44:25.274Z",
+      "type": "lockdown",
+      "moduleId": "server_lockdown",
+      "actor": "Web Dashboard",
+      "detail": "เปิดโหมด Lockdown (28 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์"
+    },
+    {
+      "id": "1798165964890-1hw92",
+      "ts": "2026-12-25T02:32:44.890Z",
+      "type": "config",
+      "moduleId": "qotd_system",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบคำถามประจำวัน (QOTD)"
+    },
+    {
+      "id": "1798165964806-weq1o",
+      "ts": "2026-12-25T02:32:44.806Z",
+      "type": "config",
+      "moduleId": "qotd_system",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบคำถามประจำวัน (QOTD)"
+    },
+    {
+      "id": "1798165964711-vzc80",
+      "ts": "2026-12-25T02:32:44.711Z",
+      "type": "config",
+      "moduleId": "qotd_system",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบคำถามประจำวัน (QOTD)"
+    },
+    {
+      "id": "1798165464107-lninc",
+      "ts": "2026-12-25T02:24:24.107Z",
+      "type": "config",
+      "moduleId": "afk_mover",
+      "actor": "Web Dashboard",
+      "detail": "อัปเดตการตั้งค่า ระบบย้ายสมาชิก AFK อัตโนมัติ"
+    },
+    {
+      "id": "1798165447248-1nlgk",
+      "ts": "2026-12-25T02:24:07.248Z",
+      "type": "toggle",
+      "moduleId": "afk_mover",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบย้ายสมาชิก AFK อัตโนมัติ"
+    },
+    {
+      "id": "1798165400786-otmm2",
+      "ts": "2026-12-25T02:23:20.786Z",
+      "type": "toggle",
+      "moduleId": "anti_nuke",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)"
+    },
+    {
+      "id": "1798165290572-n3apj",
+      "ts": "2026-12-25T02:21:30.572Z",
+      "type": "toggle",
+      "moduleId": "captcha_verify",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)"
+    },
+    {
+      "id": "1798160713269-gfxzk",
+      "ts": "2026-12-25T01:05:13.269Z",
+      "type": "toggle",
+      "moduleId": "dashboard_auth",
+      "actor": "Web Dashboard",
+      "detail": "เปิด ระบบยืนยันตัวตน Web Dashboard"
+    }
+  ]
+}

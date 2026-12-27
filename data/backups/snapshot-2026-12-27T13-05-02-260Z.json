@@ -1,0 +1,2927 @@
+{
+  "createdAt": "2026-12-27T13:05:02.263Z",
+  "createdBy": "Before Single-Bot Migration",
+  "version": "2.3.0",
+  "fileCount": 7,
+  "files": {
+    "state.json": {
+      "schemaVersion": 2,
+      "guilds": {
+        "1585571517297725562": {
+          "guildId": "1585571517297725562",
+          "roles": {
+            "staff": "1585582522400505988",
+            "gang": "1585582524225163358",
+            "selfRoles": {
+              "member": "1585582526343282788",
+              "gamer": "1585582528213819525",
+              "music": "1585582530826993696",
+              "news": "1585582532857036912"
+            },
+            "botStatusManager": "1586030019292045488"
+          },
+          "categories": {
+            "server_stats": "1585820871598149744",
+            "server": "1585820883610767511",
+            "important_thing": "1585820891420561561",
+            "roles": "1585820904133234699",
+            "exchange_activities": "1585820907643863282",
+            "ticket": "1585820917001355295",
+            "gang_zone": "1585820921883660328",
+            "general_chat": "1585820930087714906",
+            "vc_zone": "1585820938128203857",
+            "global_community": "1585820963507933234",
+            "room_zone": "1585820986132135936",
+            "nitro_zone": "1585821003924242634",
+            "staff": "1585821013495648366"
+          },
+          "channels": {
+            "stat_all": "1585820873649164378",
+            "stat_members": "1585820875511435315",
+            "stat_bots": "1585820877621043270",
+            "stat_channels": "1585820879361933353",
+            "stat_roles": "1585820881425268897",
+            "welcome": "1585820886030749756",
+            "invite": "1585820887959998565",
+            "goodbye": "1585820889818333257",
+            "announce": "1585820893798735932",
+            "partner": "1585820895715528875",
+            "banner": "1585820898143768757",
+            "link_promote": "1585820899893051513",
+            "extra_roles": "1585820902145130557",
+            "self_roles": "1585820906008092782",
+            "activity_exchange": "1585820909590024365",
+            "submit_proof": "1585820911465009193",
+            "role_save": "1585820915286024264",
+            "open_ticket": "1585820919463542955",
+            "gang_announce": "1585820923729289346",
+            "role_gang": "1585820925826437240",
+            "dark_gang": "1585820927978119278",
+            "chat_general": "1585820932700901497",
+            "staff_chat": "1585820934563172452",
+            "webhook_notify": "1585820936328712202",
+            "vc_music": "1585820940099653642",
+            "vc_1": "1585820941424926872",
+            "vc_2": "1585820943924596858",
+            "vc_3": "1585820948949377034",
+            "vc_4": "1585820951495319644",
+            "vc_5": "1585820955471511582",
+            "vc_6": "1585820957392642119",
+            "vc_7": "1585820959410225163",
+            "vc_8": "1585820961901387867",
+            "global_music": "1585820965156290610",
+            "global_vc_1": "1585820966968107130",
+            "global_vc_2": "1585820968670994524",
+            "global_vc_3": "1585820970533388308",
+            "global_vc_4": "1585820974899790036",
+            "global_vc_5": "1585820976850149410",
+            "global_vc_6": "1585820978951487528",
+            "global_vc_7": "1585820981945958503",
+            "global_vc_8": "1585820984227795117",
+            "room_control": "1585820988837203998",
+            "room_3_1": "1585820990699470948",
+            "room_3_2": "1585820992792559689",
+            "room_3_3": "1585820997091594352",
+            "room_3_4": "1585820999386013798",
+            "room_3_5": "1585821002275881092",
+            "logo_nitro": "1585821005840908409",
+            "logo_payment": "1585821007887728773",
+            "logo_delivery": "1585821009817239765",
+            "mod_logs": "1585821018960699512",
+            "ticket_logs": "1585821020881952930",
+            "bot_status_panel": "1586030138976378970"
+          },
+          "webhooks": {
+            "notifyUrl": "https://discord.com/api/webhooks/1586423100021547038/p0ikDOGH_hSCnBp9SQpnxSzrEugE7F8BVA0nenRgoJgL99YNALhFq4SZ7AZpTwtzJ2eJ"
+          },
+          "tickets": {},
+          "roomOwners": {},
+          "modules": {
+            "welcome": {
+              "enabled": true,
+              "channelId": "1585820886030749756",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "anti_raid": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "spam_protection": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "intercept_logging": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "ability_summary": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "admin_management": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "shield_status": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "server_lockdown": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "verify": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820902145130557",
+              "messageIds": []
+            },
+            "role_save": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820915286024264",
+              "messageIds": []
+            },
+            "goodbye": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820889818333257",
+              "messageIds": []
+            },
+            "invite_tracker": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820887959998565",
+              "messageIds": []
+            },
+            "server_stats": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "activity_log": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "message_log": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.355Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "voice_log": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "role_log": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821018960699512",
+              "messageIds": []
+            },
+            "self_roles": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820906008092782",
+              "messageIds": []
+            },
+            "auto_role": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "ticket": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820919463542955",
+              "messageIds": []
+            },
+            "private_room": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820988837203998",
+              "messageIds": []
+            },
+            "announce": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820893798735932",
+              "messageIds": []
+            },
+            "webhook_notify": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820936328712202",
+              "messageIds": []
+            },
+            "poll": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820932700901497",
+              "messageIds": []
+            },
+            "suggestion": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820932700901497",
+              "messageIds": []
+            },
+            "giveaway": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820909590024365",
+              "messageIds": []
+            },
+            "partner": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820895715528875",
+              "messageIds": []
+            },
+            "banner_info": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820898143768757",
+              "messageIds": []
+            },
+            "gang_zone": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820923729289346",
+              "messageIds": []
+            },
+            "admin_commands": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "server_setup": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:55:45.453Z",
+              "updatedBy": "Server Owner (Web)",
+              "config": {
+                "autoSyncDefaultChannels": true
+              }
+            },
+            "nitro_zone": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585821005840908409",
+              "messageIds": []
+            },
+            "proof_exchange": {
+              "enabled": true,
+              "channelId": "1585820911465009193",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "order_queue": {
+              "enabled": true,
+              "channelId": "1585821009817239765",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "vouch_review": {
+              "enabled": true,
+              "channelId": "1585821009817239765",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "slip_invoice": {
+              "enabled": true,
+              "channelId": "1585821007887728773",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "referral_reward": {
+              "enabled": true,
+              "channelId": "1585820887959998565",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "leveling_xp": {
+              "enabled": true,
+              "channelId": "1585820932700901497",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "birthday_system": {
+              "enabled": true,
+              "channelId": "1585820932700901497",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "confession_box": {
+              "enabled": true,
+              "channelId": "1585820932700901497",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "qotd_system": {
+              "enabled": true,
+              "channelId": "1585820932700901497",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "config": {
+                "autoPostDaily": true
+              }
+            },
+            "starboard": {
+              "enabled": true,
+              "channelId": "1585820932700901497",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "lfg_party_finder": {
+              "enabled": true,
+              "channelId": "1585820932700901497",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "music_radio_player": {
+              "enabled": true,
+              "channelId": "1585820940099653642",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "media_only_channel": {
+              "enabled": true,
+              "channelId": "1585820898143768757",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "warn_system": {
+              "enabled": true,
+              "channelId": "1585821018960699512",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "context_report": {
+              "enabled": true,
+              "channelId": "1585820934563172452",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "ticket_categories": {
+              "enabled": true,
+              "channelId": "1585820919463542955",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "ticket_sla_rating": {
+              "enabled": true,
+              "channelId": "1585820934563172452",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "staff_application": {
+              "enabled": true,
+              "channelId": "1585820934563172452",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "auto_thread": {
+              "enabled": true,
+              "channelId": "1585820911465009193",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "social_feed_alerts": {
+              "enabled": true,
+              "channelId": "1585820893798735932",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "bot_health_monitor": {
+              "enabled": true,
+              "channelId": "1585820934563172452",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "anti_nuke": {
+              "enabled": true,
+              "channelId": "1585821018960699512",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "webhook_guard": {
+              "enabled": true,
+              "channelId": "1585821018960699512",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "word_link_filter": {
+              "enabled": true,
+              "channelId": "1585821018960699512",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "alt_detector": {
+              "enabled": true,
+              "channelId": "1585821018960699512",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "dashboard_auth": {
+              "enabled": true,
+              "config": {
+                "passcode": "12345"
+              },
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "captcha_verify": {
+              "enabled": false,
+              "updatedAt": "2026-12-27T08:27:38.897Z",
+              "updatedBy": "kye_park"
+            },
+            "afk_mover": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "config": {
+                "afkChannelId": "",
+                "afkMinutes": 1
+              }
+            },
+            "economy_wallet": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "daily_streak": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "shop_store": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "custom_profile": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "achievement_badges": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "minigames_pack": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "gang_manager": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "gang_bank_points": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "gang_private_channels": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "temp_voice_lobby": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "voice_time_tracker": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "staff_shift_tracker": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "mod_notes": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "scheduled_messages": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "sticky_messages": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "auto_responder": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "config": {
+                "cooldownSeconds": 5
+              }
+            },
+            "temp_role_expiry": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "auto_backup_snapshot": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "multi_guild_support": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "embed_builder_ui": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "data_retention_ttl": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "slowmode_auto": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "raid_panic_lock": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "bot_status": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1586030138976378970",
+              "messageIds": [],
+              "config": {
+                "liveChannelId": "1586030138976378970",
+                "stateText": "👥 {members} สมาชิก • {guild}",
+                "liveMessageId": "1586426847414067345",
+                "liveMessageChannelId": "1586030138976378970"
+              }
+            },
+            "role_manager": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "message_cleanup": {
+              "enabled": true,
+              "config": {
+                "enabled": true,
+                "delayMinutes": 1
+              },
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "opensource_share": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820932700901497",
+              "messageIds": []
+            },
+            "maintenance_status": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)",
+              "channelId": "1585820893798735932",
+              "messageIds": [],
+              "config": {
+                "announceChannelId": "",
+                "defaultVersion": "v2.5"
+              }
+            },
+            "anti_rogue_bot": {
+              "enabled": true,
+              "channelId": "1585821018960699512",
+              "messageIds": [],
+              "updatedAt": "2026-12-27T08:05:20.360Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "dashboard_accounts": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "channel_guard": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "server_scanner": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            },
+            "master_fleet": {
+              "enabled": true,
+              "updatedAt": "2026-12-27T08:05:20.356Z",
+              "updatedBy": "Server Owner (Web)"
+            }
+          },
+          "guildConfigs": {},
+          "lockdown": {
+            "active": false,
+            "savedOverwrites": {},
+            "deactivatedBy": "Web Dashboard",
+            "deactivatedAt": "2026-12-27T00:35:13.517Z"
+          },
+          "panels": {
+            "shieldStatus": {
+              "channelId": "1585821911659581620",
+              "messageId": "1586030353686990860"
+            }
+          }
+        },
+        "1529032986547458179": {
+          "guildId": "1529032986547458179",
+          "roles": {
+            "staff": null,
+            "gang": null,
+            "botStatusManager": null,
+            "selfRoles": {}
+          },
+          "categories": {},
+          "channels": {},
+          "webhooks": {
+            "notifyUrl": "https://discord.com/api/webhooks/1586110745224159342/dQpa4mvdn4LMyQ6lv1mgbJaSnFj3HgsprvV1ipDN_eLIN4laSTEMh8fdXdMbnfXgbVZD"
+          },
+          "tickets": {},
+          "roomOwners": {},
+          "modules": {
+            "welcome": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "goodbye": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "invite_tracker": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "verify": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "activity_log": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "message_log": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "voice_log": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "role_log": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T21:03:11.271Z",
+              "updatedBy": "Web Dashboard"
+            },
+            "self_roles": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "role_save": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "ticket": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "private_room": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "announce": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "webhook_notify": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "poll": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "suggestion": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "giveaway": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "partner": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "banner_info": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "gang_zone": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "nitro_zone": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "proof_exchange": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "order_queue": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "vouch_review": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "slip_invoice": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "referral_reward": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "leveling_xp": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "birthday_system": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "confession_box": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "qotd_system": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "starboard": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "lfg_party_finder": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "music_radio_player": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "media_only_channel": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "warn_system": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "context_report": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "ticket_categories": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "ticket_sla_rating": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "staff_application": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "auto_thread": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "social_feed_alerts": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "bot_health_monitor": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "bot_status": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "intercept_logging": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "shield_status": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "server_lockdown": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "ability_summary": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "anti_nuke": {
+              "enabled": false,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "webhook_guard": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "word_link_filter": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "alt_detector": {
+              "enabled": true,
+              "channelId": null,
+              "messageIds": [],
+              "updatedAt": "2026-12-25T19:57:51.455Z",
+              "updatedBy": "Auto-Setup"
+            },
+            "captcha_verify": {
+              "enabled": true,
+              "updatedAt": "2026-12-25T21:03:43.175Z",
+              "updatedBy": "Web Dashboard"
+            },
+            "multi_guild_support": {
+              "enabled": true,
+              "updatedAt": "2026-12-25T21:07:44.267Z",
+              "updatedBy": "Web Dashboard"
+            },
+            "message_cleanup": {
+              "enabled": true,
+              "config": {
+                "enabled": true,
+                "delayMinutes": 1
+              },
+              "updatedAt": "2026-12-25T21:06:22.485Z",
+              "updatedBy": "Web Dashboard"
+            }
+          },
+          "guildConfigs": {},
+          "lockdown": {
+            "active": false,
+            "savedOverwrites": {}
+          }
+        }
+      },
+      "guildConfigs": {}
+    },
+    "saved-roles.json": {},
+    "invites.json": {
+      "1585571517297725562": {
+        "counts": {
+          "374106206454808586": 4
+        },
+        "invitedBy": {
+          "1585794225604268102": "374106206454808586"
+        }
+      }
+    },
+    "modules-data.json": {
+      "polls": {
+        "1585905145776967691": {
+          "question": "คืออะไร",
+          "choices": [
+            "กบ",
+            "ไก่",
+            "นก"
+          ],
+          "votes": {
+            "0": [
+              "374106206454808586"
+            ],
+            "1": [],
+            "2": []
+          },
+          "closed": true,
+          "authorId": "374106206454808586",
+          "authorTag": "kye_park",
+          "createdAt": "2026-12-25T06:20:51.779Z",
+          "closedBy": "kye_park",
+          "closedAt": "2026-12-25T06:21:28.671Z"
+        }
+      },
+      "suggestions": {},
+      "giveaways": {},
+      "auditLogs": [
+        {
+          "id": "1798373314297-qdwzs",
+          "ts": "2026-12-27T12:08:34.297Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798372950765-r6flh",
+          "ts": "2026-12-27T12:02:30.765Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798372550111-lgys9",
+          "ts": "2026-12-27T11:55:50.111Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798372329892-unuod",
+          "ts": "2026-12-27T11:52:09.892Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798361752878-oulz4",
+          "ts": "2026-12-27T08:55:52.878Z",
+          "type": "config",
+          "moduleId": "server_setup",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบสร้างและรีบิลด์โครงสร้าง",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798361739106-4w6ji",
+          "ts": "2026-12-27T08:55:39.106Z",
+          "type": "config",
+          "moduleId": "server_setup",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบสร้างและรีบิลด์โครงสร้าง",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798361644075-tf5b6",
+          "ts": "2026-12-27T08:54:04.075Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-3 (บอทตัวที่ 3 (ร้านค้า ตั๋ว & ทีมงาน)) • 0 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798360616997-29t2x",
+          "ts": "2026-12-27T08:36:56.998Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798360614460-63vat",
+          "ts": "2026-12-27T08:36:54.460Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-2 (บอทตัวที่ 2 (เพลง & ห้องเสียง)) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798360181089-hv3x3",
+          "ts": "2026-12-27T08:29:41.089Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798360059258-uycgf",
+          "ts": "2026-12-27T08:27:39.258Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798358726986-mhkn7",
+          "ts": "2026-12-27T08:05:26.986Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798358692477-zl7jy",
+          "ts": "2026-12-27T08:04:52.477Z",
+          "type": "sync",
+          "actor": "Server Owner (Web)",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798358115416-glbbu",
+          "ts": "2026-12-27T07:55:15.416Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331733478-ugbx7",
+          "ts": "2026-12-27T00:35:33.478Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331630878-c33a5",
+          "ts": "2026-12-27T00:33:50.878Z",
+          "type": "lockdown",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "เปิดโหมด Lockdown (29 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331607018-xdrqv",
+          "ts": "2026-12-27T00:33:27.018Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331606081-d9eo3",
+          "ts": "2026-12-27T00:33:26.081Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331546640-qwxp2",
+          "ts": "2026-12-27T00:32:26.640Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798331390185-ocw3f",
+          "ts": "2026-12-27T00:29:50.185Z",
+          "type": "config",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบแจ้งสถานะปิดปรับปรุงและอัปเดต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331388977-qrxdn",
+          "ts": "2026-12-27T00:29:48.977Z",
+          "type": "config",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบแจ้งสถานะปิดปรับปรุงและอัปเดต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331387969-bbs8p",
+          "ts": "2026-12-27T00:29:47.969Z",
+          "type": "config",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบแจ้งสถานะปิดปรับปรุงและอัปเดต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331387191-v2njj",
+          "ts": "2026-12-27T00:29:47.191Z",
+          "type": "config",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบแจ้งสถานะปิดปรับปรุงและอัปเดต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331386176-ms4a1",
+          "ts": "2026-12-27T00:29:46.176Z",
+          "type": "config",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบแจ้งสถานะปิดปรับปรุงและอัปเดต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798331382225-meuee",
+          "ts": "2026-12-27T00:29:42.225Z",
+          "type": "config",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบแจ้งสถานะปิดปรับปรุงและอัปเดต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798330605959-gbmtw",
+          "ts": "2026-12-27T00:16:45.959Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798330603965-wnzqe",
+          "ts": "2026-12-27T00:16:43.965Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-2 (บอทตัวที่ 2 (เพลง & ห้องเสียง)) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798329720758-4z850",
+          "ts": "2026-12-27T00:02:00.758Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798329093005-igbkp",
+          "ts": "2026-12-26T23:51:33.005Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798329091299-j3bpl",
+          "ts": "2026-12-26T23:51:31.299Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-2 (บอทตัวที่ 2 (เพลง & ห้องเสียง)) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798328432459-jt8kb",
+          "ts": "2026-12-26T23:40:32.459Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798327511601-nrr6g",
+          "ts": "2026-12-26T23:25:11.601Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798327510707-vpqiu",
+          "ts": "2026-12-26T23:25:10.707Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-2 (บอทตัวที่ 2 (เพลง & ห้องเสียง)) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798326131830-kmsmq",
+          "ts": "2026-12-26T23:02:11.830Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798326130670-twqxs",
+          "ts": "2026-12-26T23:02:10.670Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798326064656-l7t9q",
+          "ts": "2026-12-26T23:01:04.656Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-2 (บอทตัวที่ 2 (เพลง & ห้องเสียง)) • 6 โมดูล",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798323570580-d5siv",
+          "ts": "2026-12-26T22:19:30.580Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Master Shutdown",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798323542951-0l8qf",
+          "ts": "2026-12-26T22:19:02.951Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798323206382-s2hdo",
+          "ts": "2026-12-26T22:13:26.382Z",
+          "type": "config",
+          "moduleId": "message_cleanup",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบลบข้อความตอบกลับอัตโนมัติ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798323183519-4yu14",
+          "ts": "2026-12-26T22:13:03.520Z",
+          "type": "sync",
+          "actor": "Server Owner (Web)",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798323013113-y3515",
+          "ts": "2026-12-26T22:10:13.113Z",
+          "type": "sync",
+          "actor": "Server Owner (Web)",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798322950063-ay6hl",
+          "ts": "2026-12-26T22:09:10.063Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798322929156-o81bi",
+          "ts": "2026-12-26T22:08:49.156Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798322737617-xfrwc",
+          "ts": "2026-12-26T22:05:37.617Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798322683729-g4f4b",
+          "ts": "2026-12-26T22:04:43.729Z",
+          "type": "master_worker_start",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิดบอทลูก บอทตัวที่ 2 (เพลง & ห้องเสียง) (bot-2) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798322115313-60to7",
+          "ts": "2026-12-26T21:55:15.313Z",
+          "type": "master_worker_config",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ตั้งค่า bot-2 (บอทตัวที่ 2 (เพลง & ห้องเสียง)) • 6 โมดูล",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798320230331-g7qdp",
+          "ts": "2026-12-26T21:23:50.331Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798320225931-outyn",
+          "ts": "2026-12-26T21:23:45.931Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "ปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798320221442-jcoqg",
+          "ts": "2026-12-26T21:23:41.442Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798320212304-0vo41",
+          "ts": "2026-12-26T21:23:32.304Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "ปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798320209495-yknv5",
+          "ts": "2026-12-26T21:23:29.495Z",
+          "type": "sync",
+          "actor": "Server Owner (Web)",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798320115173-8qov9",
+          "ts": "2026-12-26T21:21:55.174Z",
+          "type": "bulk",
+          "actor": "Server Owner (Web)",
+          "detail": "เปิด (all) จำนวน 93 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798317359439-4ktd0",
+          "ts": "2026-12-26T20:35:59.439Z",
+          "type": "master_worker_stop",
+          "moduleId": "master_fleet",
+          "actor": "Server Owner (Web)",
+          "detail": "ปิดบอทลูก บอทตัวที่ 5 (bot-5)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798315455231-kjp1n",
+          "ts": "2026-12-26T20:04:15.231Z",
+          "type": "server_scanner_delete",
+          "moduleId": "server_scanner",
+          "actor": "Server Owner (Web)",
+          "detail": "ลบ 74 รายการ (ข้าม 0, ผิดพลาด 0): #👥・All Members: 25, #🧑・Members: 22, #🤖・Bots: 3, #📁・Channels: 79, #╭👋・welcome, #├📨・invite และอีก 68 รายการ",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798303740372-5542d",
+          "ts": "2026-12-26T16:49:00.373Z",
+          "type": "config",
+          "moduleId": "bot_status",
+          "actor": "Server Owner (Web)",
+          "detail": "อัปเดตการตั้งค่า ระบบสถานะและการ์ดแสดงผลบอต",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798297993816-qczx8",
+          "ts": "2026-12-26T15:13:13.816Z",
+          "type": "unlock",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (29 ห้อง)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798297985853-l13q5",
+          "ts": "2026-12-26T15:13:05.853Z",
+          "type": "sync",
+          "actor": "Server Owner (Web)",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (2 โมดูล)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798297968951-eqqlp",
+          "ts": "2026-12-26T15:12:48.951Z",
+          "type": "lockdown",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "เปิดโหมด Lockdown (29 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798297878007-p5f97",
+          "ts": "2026-12-26T15:11:18.007Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798297871593-nbk5m",
+          "ts": "2026-12-26T15:11:11.593Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Server Owner (Web)",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798295383875-27sp0",
+          "ts": "2026-12-26T14:29:43.875Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Web Dashboard",
+          "detail": "🔧 ปิดปรับปรุงระบบ (Maintenance)"
+        },
+        {
+          "id": "1798294741925-ohd7q",
+          "ts": "2026-12-26T14:19:01.925Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 88 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798294739833-h3x3w",
+          "ts": "2026-12-26T14:18:59.833Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 88 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798294714245-yolfc",
+          "ts": "2026-12-26T14:18:34.245Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Web Dashboard",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798294472459-jqndw",
+          "ts": "2026-12-26T14:14:32.459Z",
+          "guildId": "1585571517297725562",
+          "type": "maintenance",
+          "moduleId": "maintenance_status",
+          "actor": "Web Dashboard",
+          "detail": "🟢 ระบบทำงานปกติ"
+        },
+        {
+          "id": "1798293494612-w9lut",
+          "ts": "2026-12-26T13:58:14.612Z",
+          "type": "backup",
+          "moduleId": "auto_backup_snapshot",
+          "actor": "Web Dashboard",
+          "detail": "สำรองข้อมูล snapshot-2026-12-26T13-58-14-599Z.json",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798293455901-ed8a0",
+          "ts": "2026-12-26T13:57:35.901Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 88 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798232895487-z2078",
+          "ts": "2026-12-25T21:08:15.487Z",
+          "type": "toggle",
+          "moduleId": "multi_guild_support",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบรองรับหลายเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798232864357-5ts58",
+          "ts": "2026-12-25T21:07:44.357Z",
+          "type": "toggle",
+          "moduleId": "multi_guild_support",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบรองรับหลายเซิร์ฟเวอร์",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798232782827-0mxcd",
+          "ts": "2026-12-25T21:06:22.828Z",
+          "type": "config",
+          "moduleId": "message_cleanup",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบลบข้อความตอบกลับอัตโนมัติ",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798232712198-mf7xw",
+          "ts": "2026-12-25T21:05:12.198Z",
+          "type": "toggle",
+          "moduleId": "multi_guild_support",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบรองรับหลายเซิร์ฟเวอร์",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798232623242-5euvt",
+          "ts": "2026-12-25T21:03:43.242Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798232591370-h8v9t",
+          "ts": "2026-12-25T21:03:11.370Z",
+          "type": "toggle",
+          "moduleId": "role_log",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบบันทึกการเปลี่ยนยศ",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798232582769-xe390",
+          "ts": "2026-12-25T21:03:02.769Z",
+          "type": "toggle",
+          "moduleId": "role_log",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบบันทึกการเปลี่ยนยศ",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798232554704-pws6y",
+          "ts": "2026-12-25T21:02:34.704Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 86 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798232328227-6d7zt",
+          "ts": "2026-12-25T20:58:48.227Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "ปิด (all) จำนวน 86 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798231965409-kwtgs",
+          "ts": "2026-12-25T20:52:45.409Z",
+          "type": "toggle",
+          "moduleId": "dashboard_auth",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบยืนยันตัวตน Web Dashboard",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798228235154-7u4g6",
+          "ts": "2026-12-25T19:50:35.154Z",
+          "type": "sync",
+          "actor": "kye_park",
+          "detail": "ซิงค์ห้องค่าเริ่มต้นอัตโนมัติ (0 โมดูล)",
+          "guildId": "1529032986547458179"
+        },
+        {
+          "id": "1798225242698-zkz7u",
+          "ts": "2026-12-25T19:00:42.698Z",
+          "type": "config",
+          "moduleId": "message_cleanup",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบลบข้อความตอบกลับอัตโนมัติ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798221015499-v9fjl",
+          "ts": "2026-12-25T17:50:15.499Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219585117-dvr2r",
+          "ts": "2026-12-25T17:26:25.117Z",
+          "type": "unlock",
+          "moduleId": "server_lockdown",
+          "actor": "kye_park",
+          "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (29 ห้อง)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219517480-05cn4",
+          "ts": "2026-12-25T17:25:17.480Z",
+          "type": "lockdown",
+          "moduleId": "server_lockdown",
+          "actor": "kye_park",
+          "detail": "เปิดโหมด Lockdown (29 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219479044-kgccr",
+          "ts": "2026-12-25T17:24:39.044Z",
+          "type": "toggle",
+          "moduleId": "ability_summary",
+          "actor": "kye_park",
+          "detail": "เปิด หน้าสรุปความสามารถ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219476936-f30ok",
+          "ts": "2026-12-25T17:24:36.936Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219475242-6xe92",
+          "ts": "2026-12-25T17:24:35.242Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219473037-184l7",
+          "ts": "2026-12-25T17:24:33.037Z",
+          "type": "toggle",
+          "moduleId": "spam_protection",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบป้องกันสแปม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219429075-4pw6o",
+          "ts": "2026-12-25T17:23:49.075Z",
+          "type": "toggle",
+          "moduleId": "raid_panic_lock",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219413647-ynasr",
+          "ts": "2026-12-25T17:23:33.649Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219407496-55v6b",
+          "ts": "2026-12-25T17:23:27.496Z",
+          "type": "toggle",
+          "moduleId": "alt_detector",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219405108-bhvei",
+          "ts": "2026-12-25T17:23:25.108Z",
+          "type": "toggle",
+          "moduleId": "slowmode_auto",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบ Dynamic Auto-Slowmode",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219392081-fgjhc",
+          "ts": "2026-12-25T17:23:12.081Z",
+          "type": "toggle",
+          "moduleId": "slowmode_auto",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบ Dynamic Auto-Slowmode",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219389980-6nb10",
+          "ts": "2026-12-25T17:23:09.980Z",
+          "type": "toggle",
+          "moduleId": "raid_panic_lock",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219388021-2tkgd",
+          "ts": "2026-12-25T17:23:08.021Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219385973-200ti",
+          "ts": "2026-12-25T17:23:05.973Z",
+          "type": "toggle",
+          "moduleId": "alt_detector",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219383686-wcwv5",
+          "ts": "2026-12-25T17:23:03.686Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219381749-nu4l0",
+          "ts": "2026-12-25T17:23:01.749Z",
+          "type": "toggle",
+          "moduleId": "spam_protection",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบป้องกันสแปม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219379526-gtf8k",
+          "ts": "2026-12-25T17:22:59.526Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219377297-lfltd",
+          "ts": "2026-12-25T17:22:57.297Z",
+          "type": "toggle",
+          "moduleId": "ability_summary",
+          "actor": "kye_park",
+          "detail": "ปิด หน้าสรุปความสามารถ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219372445-bvcb1",
+          "ts": "2026-12-25T17:22:52.445Z",
+          "type": "toggle",
+          "moduleId": "word_link_filter",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219370247-18lhn",
+          "ts": "2026-12-25T17:22:50.247Z",
+          "type": "toggle",
+          "moduleId": "word_link_filter",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219361592-f6soc",
+          "ts": "2026-12-25T17:22:41.592Z",
+          "type": "toggle",
+          "moduleId": "raid_panic_lock",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219355715-4plwl",
+          "ts": "2026-12-25T17:22:35.715Z",
+          "type": "toggle",
+          "moduleId": "slowmode_auto",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบ Dynamic Auto-Slowmode",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219349578-8mv2u",
+          "ts": "2026-12-25T17:22:29.578Z",
+          "type": "toggle",
+          "moduleId": "alt_detector",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219344384-rpd04",
+          "ts": "2026-12-25T17:22:24.384Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219336893-xhcek",
+          "ts": "2026-12-25T17:22:16.893Z",
+          "type": "toggle",
+          "moduleId": "word_link_filter",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219332102-pb70r",
+          "ts": "2026-12-25T17:22:12.102Z",
+          "type": "toggle",
+          "moduleId": "webhook_guard",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบเฝ้าระวัง Webhook แปลกปลอม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219326151-4sctm",
+          "ts": "2026-12-25T17:22:06.151Z",
+          "type": "toggle",
+          "moduleId": "anti_nuke",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219318801-q292h",
+          "ts": "2026-12-25T17:21:58.801Z",
+          "type": "toggle",
+          "moduleId": "ability_summary",
+          "actor": "Web Dashboard",
+          "detail": "เปิด หน้าสรุปความสามารถ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219314144-fj7i1",
+          "ts": "2026-12-25T17:21:54.144Z",
+          "type": "toggle",
+          "moduleId": "admin_management",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบเฝ้าระวังแอดมิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219306730-l7p65",
+          "ts": "2026-12-25T17:21:46.730Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219300824-7nd8x",
+          "ts": "2026-12-25T17:21:40.824Z",
+          "type": "toggle",
+          "moduleId": "intercept_logging",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบห้องดักแชท",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219295147-ce6bf",
+          "ts": "2026-12-25T17:21:35.147Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219289342-quegx",
+          "ts": "2026-12-25T17:21:29.342Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219286716-l4qha",
+          "ts": "2026-12-25T17:21:26.716Z",
+          "type": "toggle",
+          "moduleId": "spam_protection",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันสแปม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219277065-6yug2",
+          "ts": "2026-12-25T17:21:17.065Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "ปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219272453-tytz6",
+          "ts": "2026-12-25T17:21:12.453Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219268234-9vyj2",
+          "ts": "2026-12-25T17:21:08.234Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "ปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219259658-bzrdj",
+          "ts": "2026-12-25T17:20:59.658Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219253341-swosm",
+          "ts": "2026-12-25T17:20:53.341Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219248113-jh34x",
+          "ts": "2026-12-25T17:20:48.113Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219244702-w3rjd",
+          "ts": "2026-12-25T17:20:44.702Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219242718-w6xdh",
+          "ts": "2026-12-25T17:20:42.718Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219240695-w6brj",
+          "ts": "2026-12-25T17:20:40.695Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219222286-0gn0e",
+          "ts": "2026-12-25T17:20:22.286Z",
+          "type": "plug",
+          "moduleId": "welcome",
+          "actor": "Web Dashboard",
+          "detail": "เชื่อมโยง ระบบต้อนรับสมาชิก → #╭👋・welcome",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798219210340-p90l7",
+          "ts": "2026-12-25T17:20:10.340Z",
+          "type": "unplug",
+          "moduleId": "welcome",
+          "actor": "Web Dashboard",
+          "detail": "ถอดการเชื่อมต่อ ระบบต้อนรับสมาชิก (ลบข้อความบอท 0 รายการ)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798212645427-t8g7w",
+          "ts": "2026-12-25T15:30:45.427Z",
+          "type": "config",
+          "moduleId": "auto_responder",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบตอบกลับอัตโนมัติ (FAQ)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798210736695-oddp5",
+          "ts": "2026-12-25T14:58:56.695Z",
+          "type": "sync",
+          "actor": "Web Dashboard",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209850106-wfawt",
+          "ts": "2026-12-25T14:44:10.106Z",
+          "type": "unlock",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (29 ห้อง)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209793522-fucrf",
+          "ts": "2026-12-25T14:43:13.522Z",
+          "type": "lockdown",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "เปิดโหมด Lockdown (29 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209760951-gvp9t",
+          "ts": "2026-12-25T14:42:40.951Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209747459-94ggz",
+          "ts": "2026-12-25T14:42:27.459Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209747090-xciqg",
+          "ts": "2026-12-25T14:42:27.090Z",
+          "type": "toggle",
+          "moduleId": "intercept_logging",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบห้องดักแชท",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209746226-7ck2v",
+          "ts": "2026-12-25T14:42:26.226Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209740019-gqa35",
+          "ts": "2026-12-25T14:42:20.019Z",
+          "type": "toggle",
+          "moduleId": "slowmode_auto",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบ Dynamic Auto-Slowmode",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209738561-7sa0m",
+          "ts": "2026-12-25T14:42:18.561Z",
+          "type": "toggle",
+          "moduleId": "raid_panic_lock",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบขยายการล็อกฉุกเฉิน (Panic Lock)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209734447-6esrp",
+          "ts": "2026-12-25T14:42:14.447Z",
+          "type": "toggle",
+          "moduleId": "ability_summary",
+          "actor": "Web Dashboard",
+          "detail": "ปิด หน้าสรุปความสามารถ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209733979-epagw",
+          "ts": "2026-12-25T14:42:13.979Z",
+          "type": "toggle",
+          "moduleId": "word_link_filter",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบกรองคำหยาบและลิงก์อันตราย",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209731094-1jyxq",
+          "ts": "2026-12-25T14:42:11.094Z",
+          "type": "toggle",
+          "moduleId": "webhook_guard",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบเฝ้าระวัง Webhook แปลกปลอม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209730225-535la",
+          "ts": "2026-12-25T14:42:10.225Z",
+          "type": "toggle",
+          "moduleId": "alt_detector",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบตรวจจับบัญชีสำรอง (Alt Detector)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209729061-5zp5w",
+          "ts": "2026-12-25T14:42:09.061Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209727880-9t7vy",
+          "ts": "2026-12-25T14:42:07.880Z",
+          "type": "toggle",
+          "moduleId": "anti_nuke",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209723154-w6v61",
+          "ts": "2026-12-25T14:42:03.154Z",
+          "type": "toggle",
+          "moduleId": "admin_management",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบเฝ้าระวังแอดมิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209722239-nwu8i",
+          "ts": "2026-12-25T14:42:02.239Z",
+          "type": "toggle",
+          "moduleId": "spam_protection",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันสแปม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209720840-0snrr",
+          "ts": "2026-12-25T14:42:00.840Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209703090-elxbw",
+          "ts": "2026-12-25T14:41:43.090Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209698394-9d3jk",
+          "ts": "2026-12-25T14:41:38.394Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "ปิด (all) จำนวน 85 ระบบ",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209682607-sfrf5",
+          "ts": "2026-12-25T14:41:22.607Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209680247-9ps7c",
+          "ts": "2026-12-25T14:41:20.247Z",
+          "type": "toggle",
+          "moduleId": "webhook_guard",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบเฝ้าระวัง Webhook แปลกปลอม",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209678040-9lh4j",
+          "ts": "2026-12-25T14:41:18.040Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209675134-ky7bq",
+          "ts": "2026-12-25T14:41:15.134Z",
+          "type": "toggle",
+          "moduleId": "anti_nuke",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209670983-os76m",
+          "ts": "2026-12-25T14:41:10.983Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209668410-ioe9p",
+          "ts": "2026-12-25T14:41:08.410Z",
+          "type": "toggle",
+          "moduleId": "admin_management",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบเฝ้าระวังแอดมิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209664152-dwrj4",
+          "ts": "2026-12-25T14:41:04.152Z",
+          "type": "toggle",
+          "moduleId": "admin_management",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบเฝ้าระวังแอดมิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209662754-q24yr",
+          "ts": "2026-12-25T14:41:02.754Z",
+          "type": "toggle",
+          "moduleId": "admin_management",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบเฝ้าระวังแอดมิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209661919-ljbt4",
+          "ts": "2026-12-25T14:41:01.919Z",
+          "type": "toggle",
+          "moduleId": "admin_management",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบเฝ้าระวังแอดมิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209572415-twkxd",
+          "ts": "2026-12-25T14:39:32.415Z",
+          "type": "toggle",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบล็อกเซิร์ฟเวอร์ฉุกเฉิน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209562139-83ld4",
+          "ts": "2026-12-25T14:39:22.139Z",
+          "type": "toggle",
+          "moduleId": "intercept_logging",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบห้องดักแชท",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209556065-colqn",
+          "ts": "2026-12-25T14:39:16.065Z",
+          "type": "toggle",
+          "moduleId": "anti_nuke",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209554220-wz2e6",
+          "ts": "2026-12-25T14:39:14.220Z",
+          "type": "toggle",
+          "moduleId": "anti_nuke",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209522655-38v9j",
+          "ts": "2026-12-25T14:38:42.655Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798209519439-9kjxl",
+          "ts": "2026-12-25T14:38:39.439Z",
+          "type": "toggle",
+          "moduleId": "shield_status",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบตรวจสอบสถานะการป้องกัน",
+          "guildId": "1585571517297725562"
+        },
+        {
+          "id": "1798207747141-6nf0b",
+          "ts": "2026-12-25T14:09:07.141Z",
+          "type": "toggle",
+          "moduleId": "intercept_logging",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบห้องดักแชท"
+        },
+        {
+          "id": "1798207735935-c8fzu",
+          "ts": "2026-12-25T14:08:55.935Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันการบุกเซิร์ฟเวอร์"
+        },
+        {
+          "id": "1798207712458-tf8fj",
+          "ts": "2026-12-25T14:08:32.458Z",
+          "type": "toggle",
+          "moduleId": "anti_raid",
+          "actor": "Web Dashboard",
+          "detail": "ปิด ระบบป้องกันการบุกเซิร์ฟเวอร์"
+        },
+        {
+          "id": "1798207677430-kzdhw",
+          "ts": "2026-12-25T14:07:57.430Z",
+          "type": "toggle",
+          "moduleId": "spam_protection",
+          "actor": "kye_park",
+          "detail": "เปิด ระบบป้องกันสแปม"
+        },
+        {
+          "id": "1798207670878-f7kw3",
+          "ts": "2026-12-25T14:07:50.878Z",
+          "type": "toggle",
+          "moduleId": "spam_protection",
+          "actor": "kye_park",
+          "detail": "ปิด ระบบป้องกันสแปม"
+        },
+        {
+          "id": "1798202375748-jh30v",
+          "ts": "2026-12-25T12:39:35.748Z",
+          "type": "toggle",
+          "moduleId": "bot_status",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบสถานะและการ์ดแสดงผลบอต"
+        },
+        {
+          "id": "1798166874956-d969q",
+          "ts": "2026-12-25T02:47:54.956Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "เปิด (all) จำนวน 83 ระบบ"
+        },
+        {
+          "id": "1798166842077-s2ku3",
+          "ts": "2026-12-25T02:47:22.077Z",
+          "type": "sync",
+          "actor": "Web Dashboard",
+          "detail": "ซิงค์ห้องค่าเริ่มต้น (0 โมดูล)"
+        },
+        {
+          "id": "1798166798398-wbjhm",
+          "ts": "2026-12-25T02:46:38.398Z",
+          "type": "unlock",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (28 ห้อง)"
+        },
+        {
+          "id": "1798166798041-vo6z7",
+          "ts": "2026-12-25T02:46:38.041Z",
+          "type": "unlock",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "ปลดล็อกเซิร์ฟเวอร์แล้ว (28 ห้อง)"
+        },
+        {
+          "id": "1798166688282-lz4ct",
+          "ts": "2026-12-25T02:44:48.282Z",
+          "type": "bulk",
+          "actor": "Web Dashboard",
+          "detail": "ปิด (all) จำนวน 83 ระบบ"
+        },
+        {
+          "id": "1798166665274-q0hov",
+          "ts": "2026-12-25T02:44:25.274Z",
+          "type": "lockdown",
+          "moduleId": "server_lockdown",
+          "actor": "Web Dashboard",
+          "detail": "เปิดโหมด Lockdown (28 ห้อง): ตรวจพบเหตุฉุกเฉินในเซิร์ฟเวอร์"
+        },
+        {
+          "id": "1798165964890-1hw92",
+          "ts": "2026-12-25T02:32:44.890Z",
+          "type": "config",
+          "moduleId": "qotd_system",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบคำถามประจำวัน (QOTD)"
+        },
+        {
+          "id": "1798165964806-weq1o",
+          "ts": "2026-12-25T02:32:44.806Z",
+          "type": "config",
+          "moduleId": "qotd_system",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบคำถามประจำวัน (QOTD)"
+        },
+        {
+          "id": "1798165964711-vzc80",
+          "ts": "2026-12-25T02:32:44.711Z",
+          "type": "config",
+          "moduleId": "qotd_system",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบคำถามประจำวัน (QOTD)"
+        },
+        {
+          "id": "1798165464107-lninc",
+          "ts": "2026-12-25T02:24:24.107Z",
+          "type": "config",
+          "moduleId": "afk_mover",
+          "actor": "Web Dashboard",
+          "detail": "อัปเดตการตั้งค่า ระบบย้ายสมาชิก AFK อัตโนมัติ"
+        },
+        {
+          "id": "1798165447248-1nlgk",
+          "ts": "2026-12-25T02:24:07.248Z",
+          "type": "toggle",
+          "moduleId": "afk_mover",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบย้ายสมาชิก AFK อัตโนมัติ"
+        },
+        {
+          "id": "1798165400786-otmm2",
+          "ts": "2026-12-25T02:23:20.786Z",
+          "type": "toggle",
+          "moduleId": "anti_nuke",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบป้องกันยึดเซิร์ฟเวอร์ (Anti-Nuke)"
+        },
+        {
+          "id": "1798165290572-n3apj",
+          "ts": "2026-12-25T02:21:30.572Z",
+          "type": "toggle",
+          "moduleId": "captcha_verify",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบยืนยันตัวตนหลายชั้น (Captcha)"
+        },
+        {
+          "id": "1798160713269-gfxzk",
+          "ts": "2026-12-25T01:05:13.269Z",
+          "type": "toggle",
+          "moduleId": "dashboard_auth",
+          "actor": "Web Dashboard",
+          "detail": "เปิด ระบบยืนยันตัวตน Web Dashboard"
+        }
+      ]
+    },
+    "community.json": {
+      "1585571517297725562": {
+        "xp": {
+          "374106206454808586": {
+            "totalXp": 30,
+            "messages": 2
+          }
+        },
+        "profiles": {},
+        "badges": {
+          "374106206454808586": [
+            "💬 First Chat"
+          ]
+        },
+        "birthdays": {},
+        "confessions": [],
+        "starboard": {},
+        "qotdIndex": 0
+      }
+    },
+    "moderation.json": {
+      "1585571517297725562": {
+        "warnings": {},
+        "modNotes": {},
+        "reports": {},
+        "applications": {
+          "A2ZWR": {
+            "id": "A2ZWR",
+            "userId": "374106206454808586",
+            "userTag": "kye_park",
+            "availability": "23 24/7",
+            "experience": "หาความรู้",
+            "upvotes": [
+              "374106206454808586"
+            ],
+            "downvotes": [],
+            "status": "rejected",
+            "createdAt": "2026-12-25T00:54:37.899Z",
+            "reviewedBy": "kye_park"
+          }
+        },
+        "shifts": {
+          "active": {},
+          "totals": {
+            "374106206454808586": 1
+          }
+        },
+        "ticketRatings": []
+      }
+    },
+    "automation.json": {
+      "1585571517297725562": {
+        "tempVoices": {},
+        "voiceMinutes": {
+          "374106206454808586": 50
+        },
+        "music": {
+          "queue": [],
+          "nowPlaying": {
+            "title": "จดจำ - Only Monday |Official MV|",
+            "artist": "GeneLab",
+            "url": "https://www.youtube.com/watch?v=XJRkTyvoL4k",
+            "durationSec": 421,
+            "isLive": false,
+            "thumbnailUrl": "https://i.ytimg.com/vi/XJRkTyvoL4k/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_lp5FH93pI2dHw9-DrBqSWlpb1g",
+            "sourceType": "youtube",
+            "requestedBy": "Server Owner (Web)"
+          },
+          "paused": false,
+          "loop": false,
+          "volume": 50,
+          "panelChannelId": "1585820940099653642",
+          "panelMessageId": null,
+          "lastNotice": "🎵 เริ่มเล่น จดจำ - Only Monday |Official MV| โดย Server Owner (Web)",
+          "queuePanelChannelId": "1585820940099653642",
+          "queuePanelMessageId": "1586066354010587167",
+          "shuffle": true,
+          "history": [
+            {
+              "title": "ทุง ทุง - บี้เดอะสกา [Official MV]",
+              "artist": "THE SKA RECORDS and Bie The Ska",
+              "url": "https://www.youtube.com/watch?v=yortPmOiSN8",
+              "durationSec": 203,
+              "isLive": false,
+              "thumbnailUrl": "https://i.ytimg.com/vi/yortPmOiSN8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArA0fhHo2QK50qg--qtYTM3SxHTw",
+              "sourceType": "youtube",
+              "requestedBy": "Server Owner (Web)"
+            },
+            {
+              "title": "Flo Rida feat. T-Pain - Low | Lyrics",
+              "artist": "Dark City Sounds",
+              "url": "https://www.youtube.com/watch?v=CxPc1Q3-0zc",
+              "durationSec": 230,
+              "isLive": false,
+              "thumbnailUrl": "https://i.ytimg.com/vi/CxPc1Q3-0zc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDWBntnPo1HIXkXVbNL2k30UwnUkw",
+              "sourceType": "youtube",
+              "requestedBy": "Server Owner (Web)"
+            }
+          ],
+          "favorites": {},
+          "panelImageUrl": "https://cdn.discordapp.com/attachments/1585820940099653642/1586095044086202459/yume-network-music-banner.jpg?ex=6b3207de&is=6b30b65e&hm=15a9d45adfc74b2244763208ccac73252a433d71997fbcb0b19a0c0a867d92ba&",
+          "loopMode": "off",
+          "filterPreset": "bassboost",
+          "loudnorm": false,
+          "autoPlay": false,
+          "mode247": false,
+          "autoPauseEmpty": true,
+          "voteSkips": []
+        },
+        "schedules": [],
+        "stickies": {},
+        "autoResponders": [],
+        "feeds": [],
+        "tempRoles": []
+      },
+      "1529032986547458179": {
+        "tempVoices": {},
+        "voiceMinutes": {
+          "374106206454808586": 35
+        },
+        "music": {
+          "queue": [],
+          "nowPlaying": null,
+          "paused": false,
+          "loop": false,
+          "volume": 70,
+          "shuffle": false,
+          "history": [
+            {
+              "title": "ขอนไม้กับเรือ : บ่าววี RSIAM [Official Audio]",
+              "artist": "RsiamMusic : อาร์สยาม",
+              "url": "https://www.youtube.com/watch?v=L3VY-Rosp78",
+              "durationSec": 255,
+              "isLive": false,
+              "thumbnailUrl": "https://i.ytimg.com/vi/L3VY-Rosp78/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuFT904b5xIRCSBeB9NWqtFE7YhA",
+              "sourceType": "youtube",
+              "requestedBy": "kye_park"
+            },
+            {
+              "title": "MV ABC ชักกระตุก Ost.ไอฟาย..แต๊งกิ้ว..เลิฟยู้",
+              "artist": "GTHchannel",
+              "url": "https://www.youtube.com/watch?v=s7LnTi9tXyg",
+              "durationSec": 172,
+              "isLive": false,
+              "thumbnailUrl": "https://i.ytimg.com/vi/s7LnTi9tXyg/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCBzdD8BkHUI72-8ndz3fnZZ-Xe_Q",
+              "sourceType": "youtube",
+              "requestedBy": "kye_park"
+            },
+            {
+              "title": "เพื่อนเล่น ไม่เล่นเพื่อน (Just Being Friendly) - Tilly Birds Feat. MILLI |Official MV|",
+              "artist": "GeneLab",
+              "url": "https://www.youtube.com/watch?v=AJEoJYgktb4",
+              "durationSec": 261,
+              "isLive": false,
+              "thumbnailUrl": "https://i.ytimg.com/vi/AJEoJYgktb4/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDy4fJ58ZL2WbdgRA0cazlbodOQyQ",
+              "sourceType": "youtube",
+              "requestedBy": "kye_park"
+            },
+            {
+              "title": "นักโทษชาย ธีเดช  [Original ] MV OFFICIAL",
+              "artist": "ปลดล็อคเพลง Music Group",
+              "url": "https://www.youtube.com/watch?v=eG3uzP6x1lQ",
+              "durationSec": 336,
+              "isLive": false,
+              "thumbnailUrl": "https://i.ytimg.com/vi/eG3uzP6x1lQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDUbuQPUssMJyOYRIq36brPyA64KQ",
+              "sourceType": "youtube",
+              "requestedBy": "kye_park"
+            }
+          ],
+          "favorites": {},
+          "panelChannelId": "1586110654300028948",
+          "panelMessageId": "1586128580511932569",
+          "queuePanelChannelId": "1586110654300028948",
+          "queuePanelMessageId": "1586126396168601713",
+          "lastNotice": "⏹️ เล่นครบทุกเพลงในคิวแล้ว",
+          "panelImageUrl": "https://cdn.discordapp.com/attachments/1573985695200972951/1586109309614297320/yume-network-music-banner.jpg?ex=6b316c67&is=6b301ae7&hm=a8e36c5e3533b944b0f8b5fe3f40f1199b651a560c23d64aa04cce991bcccecd&",
+          "loopMode": "off",
+          "filterPreset": "normal",
+          "loudnorm": false,
+          "autoPlay": false,
+          "mode247": false,
+          "autoPauseEmpty": true,
+          "voteSkips": []
+        }
+      }
+    }
+  }
+}

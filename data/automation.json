@@ -1,0 +1,279 @@
+{
+  "1585571517297725562": {
+    "tempVoices": {},
+    "voiceMinutes": {},
+    "music": {
+      "queue": [],
+      "nowPlaying": null,
+      "paused": false,
+      "loop": false,
+      "volume": 120,
+      "panelChannelId": "1585820940099653642",
+      "panelMessageId": "1585835469684613141",
+      "lastNotice": "⏹️ เล่นครบทุกเพลงในคิวแล้ว",
+      "queuePanelChannelId": "1585820940099653642",
+      "queuePanelMessageId": "1586066354010587167",
+      "shuffle": true,
+      "history": [
+        {
+          "title": "PEE CLOCK - รักชักกระตุก ft. YOUNGOHM (Official Video)",
+          "artist": "Pattaya Boi and YOUNGOHM",
+          "url": "https://www.youtube.com/watch?v=_ax7vSmd0fc",
+          "durationSec": 220,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/_ax7vSmd0fc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB4R3F54PXGe0otkUPkeHpN2d3LJg",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "PARIS, PEARWAH - รักติดไซเรน (My Ambulance) [Official MV]",
+          "artist": "Nadao Music",
+          "url": "https://www.youtube.com/watch?v=ILU9NbWn4t0",
+          "durationSec": 376,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/ILU9NbWn4t0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB8UYg8biJ7Hmr49DP6n94rCPDoQA",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "จีบได้แฟนตายแล้ว",
+          "artist": "ยิ้ม อาร์ สยาม - Topic",
+          "url": "https://www.youtube.com/watch?v=OCvHT6hZSqI",
+          "durationSec": 209,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/OCvHT6hZSqI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCxJmnQCTYYeyhE4lIAnUDRjZIaGg",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ซมซาน -  LOSO【OFFICIAL MV】",
+          "artist": "GMM GRAMMY OFFICIAL",
+          "url": "https://www.youtube.com/watch?v=2dSGCzeuPlA",
+          "durationSec": 315,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/2dSGCzeuPlA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDPstsyowyqoLZCExm2IJrzYpCwMg",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "คนทางนั้น [ Miss You ] GiFT My Project (official audio)",
+          "artist": "GiFT MY PROJECT",
+          "url": "https://www.youtube.com/watch?v=RbQ40oF-VP0",
+          "durationSec": 241,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/RbQ40oF-VP0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBxhQbGg4KC6LAQ_WWftKjySPtOAg",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ใจกลางเมือง - LABANOON「Official MV」",
+          "artist": "Genierock",
+          "url": "https://www.youtube.com/watch?v=IOg45dmtqPc",
+          "durationSec": 329,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/IOg45dmtqPc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC0dR8aJVLZCCcwYnBl5y0JbydBVA",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "คาราบาว - ทะเลใจ  [Official Audio]",
+          "artist": "Carabao Official",
+          "url": "https://www.youtube.com/watch?v=nQCffNfwxpg",
+          "durationSec": 262,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/nQCffNfwxpg/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIGUoZTAP&rs=AOn4CLCb2gWpfECkfVKF748md6jbyc5ajQ",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ทุง ทุง - บี้เดอะสกา [Official MV]",
+          "artist": "THE SKA RECORDS and Bie The Ska",
+          "url": "https://www.youtube.com/watch?v=yortPmOiSN8",
+          "durationSec": 203,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/yortPmOiSN8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArA0fhHo2QK50qg--qtYTM3SxHTw",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "แฉ็ง - ก้อย กินรี [OFFICIAL MV]",
+          "artist": "ก้อย กินรี",
+          "url": "https://www.youtube.com/watch?v=2oc_jQJLH-s",
+          "durationSec": 246,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/2oc_jQJLH-s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCwzBSr4O34WEMsg_UNATfX-t2d_g",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "MV เพลงหลวงพี่ 4G OST.ภาพยนตร์เรื่องหลวงพี่แจ๊ส 4G (Filmguru Official)",
+          "artist": "FILM GURU Official",
+          "url": "https://www.youtube.com/watch?v=EKkCVmDlXnE",
+          "durationSec": 262,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/EKkCVmDlXnE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNsZJ--t5wS-ErSvO7Se7Fe-SL_w",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "MV เพลงหลวงพี่ 4G OST.ภาพยนตร์เรื่องหลวงพี่แจ๊ส 4G (Filmguru Official)",
+          "artist": "FILM GURU Official",
+          "url": "https://www.youtube.com/watch?v=EKkCVmDlXnE",
+          "durationSec": 262,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/EKkCVmDlXnE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNsZJ--t5wS-ErSvO7Se7Fe-SL_w",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ทุง ทุง - บี้เดอะสกา [Official MV]",
+          "artist": "THE SKA RECORDS and Bie The Ska",
+          "url": "https://www.youtube.com/watch?v=yortPmOiSN8",
+          "durationSec": 203,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/yortPmOiSN8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArA0fhHo2QK50qg--qtYTM3SxHTw",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "MV เพลงหลวงพี่ 4G OST.ภาพยนตร์เรื่องหลวงพี่แจ๊ส 4G (Filmguru Official)",
+          "artist": "FILM GURU Official",
+          "url": "https://www.youtube.com/watch?v=EKkCVmDlXnE",
+          "durationSec": 262,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/EKkCVmDlXnE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBNsZJ--t5wS-ErSvO7Se7Fe-SL_w",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ทุง ทุง - บี้เดอะสกา [Official MV]",
+          "artist": "THE SKA RECORDS and Bie The Ska",
+          "url": "https://www.youtube.com/watch?v=yortPmOiSN8",
+          "durationSec": 203,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/yortPmOiSN8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLArA0fhHo2QK50qg--qtYTM3SxHTw",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "PURPEECH - กลัวว่าฉันจะไม่เสียใจ (Fear) [Official MV]",
+          "artist": "PURPEECH Official and MILK! bkk",
+          "url": "https://www.youtube.com/watch?v=Hc4OrO4LRWw",
+          "durationSec": 295,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/Hc4OrO4LRWw/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLADGfIxr7o1PDLyeP6Daowqpdrr5Q",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "อะหยังปะล้ำปะเหลือ : ลูกตาล อาร์ สยาม [Official MV]",
+          "artist": "RsiamMusic : อาร์สยาม",
+          "url": "https://www.youtube.com/watch?v=4zlpgqLf5ik",
+          "durationSec": 276,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/4zlpgqLf5ik/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC8xg=&rs=AOn4CLCdVTui235e5_9nrDNEWRlMtaeAWQ",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "Mocca garden - ผมรักเมืองไทย (I love you Thailand)Feat:Rich reggae",
+          "artist": "Mocca Garden Thailand",
+          "url": "https://www.youtube.com/watch?v=WXsV_ZKHcm4",
+          "durationSec": 336,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/WXsV_ZKHcm4/hq720.jpg?sqp=-oaymwE6CNAFEJQDSFXyq4qpAywIARUAAIhCGAFwAcABBvABAfgB_gmAAtAFigIMCAAQARhlIEooPTAPuAL3GA==&rs=AOn4CLC_cTfAaUPkH46zuX2HMgvcZXeoMA",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "อยากโดนเป็นเจ้าของ - ไอซ์ ศรัณยู 【OFFICIAL MV】",
+          "artist": "GMM GRAMMY OFFICIAL",
+          "url": "https://www.youtube.com/watch?v=eUUhgKyWj_c",
+          "durationSec": 255,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/eUUhgKyWj_c/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAj7mJJPHsCsp_mgcTUbz03_qpfMg",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "GUNGUN - วาฬเกยตื้น [Official Audio]",
+          "artist": "GUNGUN",
+          "url": "https://www.youtube.com/watch?v=8iHB4KaehIA",
+          "durationSec": 224,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/8iHB4KaehIA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLB96d1PYEt9KrPSII9rUyWq_UKMUA",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "จดจำ - Only Monday |Official MV|",
+          "artist": "GeneLab",
+          "url": "https://www.youtube.com/watch?v=XJRkTyvoL4k",
+          "durationSec": 421,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/XJRkTyvoL4k/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA_lp5FH93pI2dHw9-DrBqSWlpb1g",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ทุงทุง - Bie The Ska | #เต้นออกกำลังกาย | The Diva Thailand ",
+          "artist": "The Diva Thailand",
+          "url": "https://www.youtube.com/watch?v=2AZnrSE3vOY",
+          "durationSec": 160,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/2AZnrSE3vOY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCiHUaYhoTAPHP9N58mVigT9D2tpQ",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        },
+        {
+          "title": "ภาพถ่าย - บิ๊กสุรินทร์ x เล็กสเร็น | (OFFICIAL MV)",
+          "artist": "BEStudiO",
+          "url": "https://www.youtube.com/watch?v=MdMD8FuXQb8",
+          "durationSec": 291,
+          "isLive": false,
+          "thumbnailUrl": "https://i.ytimg.com/vi/MdMD8FuXQb8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBo4pX5hBjDCF6DGP5b57fYaISyaQ",
+          "sourceType": "youtube",
+          "requestedBy": "kye_park"
+        }
+      ],
+      "favorites": {},
+      "panelImageUrl": "https://cdn.discordapp.com/attachments/1585820940099653642/1586095044086202459/yume-network-music-banner.jpg?ex=6b30b65e&is=6b2f64de&hm=0ea9821ec594653f7e0b9abb8125faa33863143f5aa3beca67e03c2b7ca7a600&"
+    },
+    "schedules": [],
+    "stickies": {},
+    "autoResponders": [],
+    "feeds": [],
+    "tempRoles": []
+  },
+  "1529032986547458179": {
+    "tempVoices": {},
+    "voiceMinutes": {
+      "374106206454808586": 35
+    },
+    "music": {
+      "queue": [],
+      "nowPlaying": {
+        "title": "ขอนไม้กับเรือ : บ่าววี RSIAM [Official Audio]",
+        "artist": "RsiamMusic : อาร์สยาม",
+        "url": "https://www.youtube.com/watch?v=L3VY-Rosp78",
+        "durationSec": 255,
+        "isLive": false,
+        "thumbnailUrl": "https://i.ytimg.com/vi/L3VY-Rosp78/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDuFT904b5xIRCSBeB9NWqtFE7YhA",
+        "sourceType": "youtube",
+        "requestedBy": "kye_park"
+      },
+      "paused": false,
+      "loop": true,
+      "volume": 80,
+      "shuffle": false,
+      "history": [],
+      "favorites": {},
+      "panelChannelId": "1586110654300028948",
+      "panelMessageId": "1586128580511932569",
+      "queuePanelChannelId": "1586110654300028948",
+      "queuePanelMessageId": "1586126396168601713",
+      "lastNotice": "🎵 เริ่มเล่น ขอนไม้กับเรือ : บ่าววี RSIAM [Official Audio] โดย kye_park",
+      "panelImageUrl": "https://cdn.discordapp.com/attachments/1573985695200972951/1586109309614297320/yume-network-music-banner.jpg?ex=6b30c3a7&is=6b2f7227&hm=f68adb3010c40bfcf741190700bd297803ab597951b9852c185f4250388f8243&"
+    }
+  }
+}

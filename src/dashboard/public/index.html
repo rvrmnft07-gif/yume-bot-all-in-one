@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yume Sanctuary — Winter Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="winter-theme">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Dashboard Auth Overlay -->
+    <div id="auth-overlay" class="modal-backdrop" hidden>
+      <div class="modal-card glass auth-card" style="max-width: 460px;">
+        <div class="modal-header">
+          <div>
+            <h3>🔐 ยืนยันตัวตนเข้าสู่ Dashboard</h3>
+            <p class="muted">อนุญาตเฉพาะเจ้าของเซิร์ฟเวอร์และแอดมิน (บันทึกสมาชิกและเซสชันลง SQLite)</p>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div id="auth-notice-banner" class="auth-notice" hidden></div>
+
+          <div class="auth-oauth-row">
+            <a id="btn-oauth-discord" class="btn btn-oauth btn-discord" href="/auth/discord">
+              <span>🎮 เข้าสู่ระบบด้วย Discord</span>
+            </a>
+            <a id="btn-oauth-google" class="btn btn-oauth btn-google" href="/auth/google">
+              <span>🔵 เข้าสู่ระบบด้วย Google</span>
+            </a>
+          </div>
+
+          <div class="auth-tabs" role="tablist">
+            <button type="button" class="auth-tab active" data-auth-tab="passcode">🔑 Passcode เจ้าของ</button>
+            <button type="button" class="auth-tab" data-auth-tab="local">👤 บัญชี Local</button>
+            <button type="button" class="auth-tab" data-auth-tab="register">📝 สมัครสมาชิก</button>
+          </div>
+
+          <form id="auth-login-form" class="auth-tab-panel" data-auth-panel="passcode">
+            <input id="auth-passcode-input" class="input" type="password" placeholder="กรอก Passcode เจ้าของเซิร์ฟเวอร์..." required />
+            <button class="btn btn-primary" type="submit">เข้าสู่ระบบด้วย Passcode</button>
+          </form>
+
+          <form id="auth-user-login-form" class="auth-tab-panel" data-auth-panel="local" hidden>
+            <input id="auth-login-username" class="input" type="text" placeholder="Username หรือ Email..." required />
+            <input id="auth-login-password" class="input" type="password" placeholder="รหัสผ่าน..." required />
+            <button class="btn btn-primary" type="submit">เข้าสู่ระบบด้วยบัญชี</button>
+          </form>
+
+          <form id="auth-register-form" class="auth-tab-panel" data-auth-panel="register" hidden>
+            <input id="auth-reg-username" class="input" type="text" placeholder="Username (a-z, 0-9, ., _, - ยาว 3–32 ตัว)" minlength="3" maxlength="32" required />
+            <input id="auth-reg-display" class="input" type="text" placeholder="ชื่อที่แสดง (Display Name)" maxlength="60" />
+            <input id="auth-reg-email" class="input" type="email" placeholder="อีเมล (ถ้ามี)" maxlength="120" />
+            <input id="auth-reg-password" class="input" type="password" placeholder="รหัสผ่าน (อย่างน้อย 6 ตัวอักษร)" minlength="6" required />
+            <input id="auth-reg-passcode" class="input" type="password" placeholder="Passcode เจ้าของ (ใส่เฉพาะครั้งแรกเพื่อเปิดสิทธิ์ Owner หรือเว้นว่างเพื่อรออนุมัติ)" />
+            <button class="btn btn-primary" type="submit">ส่งคำขอสมัครสมาชิก</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-shell">
+      <aside id="app-sidebar" class="app-sidebar glass" aria-label="เมนูหลัก">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo">✨</div>
+          <div>
+            <strong class="sidebar-title">YUME NETWORK</strong>
+            <span class="muted" style="font-size:0.72rem; display:block;">Command Center</span>
+          </div>
+          <button id="btn-sidebar-close" class="btn btn-secondary btn-mini sidebar-mobile-close" type="button">✖️</button>
+        </div>
+
+        <nav class="sidebar-nav" role="tablist">
+          <button type="button" class="nav-item is-active" data-nav-view="overview">🏠 <span>Overview (ภาพรวม)</span></button>
+          <button type="button" class="nav-item" data-nav-view="bots">🔌 <span>Setup &amp; Bot Control</span></button>
+          <button type="button" class="nav-item" data-nav-view="audio">🔊 <span>Audio &amp; Voice</span></button>
+          <button type="button" class="nav-item" data-nav-view="security">🛡️ <span>Security Shield</span></button>
+          <button type="button" class="nav-item" data-nav-view="modules">🧩 <span>Modules Store</span></button>
+          <button type="button" class="nav-item" data-nav-view="commands">⌨️ <span>Commands Console</span></button>
+          <button type="button" class="nav-item" data-nav-view="logs">📋 <span>Logs &amp; Analytics</span></button>
+          <button type="button" class="nav-item" data-nav-view="settings">⚙️ <span>Settings</span></button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div id="header-user-pill" class="user-pill sidebar-user-pill" hidden></div>
+          <button id="btn-logout" class="btn btn-danger-outline btn-mini" hidden style="width:100%;">ออกจากระบบ</button>
+          <div class="sidebar-guild-box">
+            <label class="muted" for="guild-switcher" style="font-size:0.72rem; display:block; margin-bottom:4px;">🏰 เซิร์ฟเวอร์เป้าหมาย</label>
+            <div id="sidebar-guild-label" class="sidebar-guild-name">Yume Sanctuary</div>
+            <select id="guild-switcher" class="input" hidden></select>
+          </div>
+        </div>
+      </aside>
+
+      <div class="app-workspace">
+        <div id="main-container" class="container" data-active-view="overview">
+          <!-- Top Header Bar -->
+          <header class="header topbar glass">
+            <div class="brand">
+              <button id="btn-sidebar-toggle" class="btn btn-secondary btn-mini sidebar-mobile-btn" type="button" aria-label="เปิดเมนู">☰</button>
+              <img id="bot-avatar" class="avatar avatar-sm" src="" alt="Bot" hidden />
+              <div id="bot-avatar-fallback" class="avatar avatar-sm avatar-fallback">YN</div>
+              <div>
+                <div class="brand-row">
+                  <span id="guild-name" class="topbar-guild-name">Yume Sanctuary</span>
+                  <span class="muted">&gt;</span>
+                  <h1 id="nav-breadcrumb">Dashboard</h1>
+                  <span id="bot-status-badge" class="badge badge-offline">● OFFLINE</span>
+                  <span id="sse-badge" class="badge badge-online" title="Real-time Stream">⚡ LIVE</span>
+                  <span id="bot-profile-badge" class="badge badge-version">🧩 All-in-One</span>
+                  <span id="app-version-badge" class="badge badge-version">v2.5 • WINTER</span>
+                </div>
+                <p class="subtitle">
+                  <span id="bot-tag">กำลังเชื่อมต่อ...</span>
+                  <span class="dot">•</span>
+                  Ping: <strong id="bot-ping">-</strong>
+                  <span class="dot">•</span>
+                  RAM: <strong id="bot-ram">-</strong>
+                  <span class="dot">•</span>
+                  Lag: <strong id="bot-lag">-</strong>
+                  <span class="dot">•</span>
+                  Up: <strong id="bot-uptime">-</strong>
+                </p>
+              </div>
+            </div>
+            <div class="header-actions">
+              <button id="btn-lockdown" class="btn btn-danger btn-mini">🚨 Emergency Lockdown</button>
+              <button id="btn-unlock" class="btn btn-success btn-mini">🔓 Unlock</button>
+              <button id="btn-dashboard-tour" class="btn btn-winter btn-mini" type="button">🎄 สอนใช้ Dashboard</button>
+              <label class="auto-refresh" title="ซิงค์สดอัตโนมัติ">
+                <input id="auto-refresh-toggle" type="checkbox" checked />
+                <span>LIVE</span>
+              </label>
+              <button id="btn-refresh" class="btn btn-secondary btn-mini">🔄</button>
+            </div>
+          </header>
+
+          <!-- Hero Welcome Banner (Overview) -->
+          <section id="hero-welcome" class="hero-welcome glass" data-views="overview">
+            <div class="hero-copy">
+              <h2>Welcome to Yume Dashboard! ✨</h2>
+              <p class="muted">ควบคุมบอทหลักครบวงจร ระบบเพลงความคมชัดสูง ความปลอดภัย Raid Shield และ 92 โมดูลจากศูนย์กลางเดียว</p>
+              <div class="hero-quick-links">
+                <button type="button" class="btn btn-primary btn-mini" data-jump-view="modules">🧩 เปิด/ปิดโมดูลทั้งหมด</button>
+                <button type="button" class="btn btn-secondary btn-mini" data-jump-view="bots">🔌 Plug &amp; Play ห้อง</button>
+              </div>
+            </div>
+            <div class="hero-mascot-wrap">
+              <img class="hero-mascot" src="/assets/yume-guide.jpg" alt="Yume Assistant" />
+            </div>
+            <div class="hero-kpis">
+              <div class="kpi-tile">
+                <span class="kpi-icon">👥</span>
+                <strong id="stat-all" class="kpi-val">0</strong>
+                <span class="kpi-label">Members (<span id="stat-humans">0</span>/<span id="stat-bots">0</span>)</span>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-icon">🔊</span>
+                <strong class="kpi-val"><span id="stat-channels">0</span> / <span id="stat-roles">0</span></strong>
+                <span class="kpi-label">Channels / Roles</span>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-icon">🤖</span>
+                <strong id="stat-active-bots" class="kpi-val">OFFLINE</strong>
+                <span class="kpi-label">Main Bot Status</span>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-icon">🧊</span>
+                <strong id="stat-core" class="kpi-val">0 / 0</strong>
+                <span class="kpi-label">Core • Shield <span id="stat-shield">0/0</span></span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Lockdown Banner -->
+          <div id="lockdown-banner" class="lockdown-banner" hidden>
+            <div>
+              <strong>🚨 เซิร์ฟเวอร์กำลังอยู่ในโหมด LOCKDOWN</strong>
+              <span id="lockdown-meta">ห้องข้อความทั้งหมดถูกระงับชั่วคราว</span>
+            </div>
+            <button id="btn-unlock-banner" class="btn btn-success">🔓 ปลดล็อกเซิร์ฟเวอร์</button>
+          </div>
+
+          <!-- Maintenance & Update Status Banner -->
+          <div id="maintenance-banner" class="maintenance-banner" hidden>
+            <div>
+              <strong id="maintenance-banner-title">🔧 สถานะระบบ</strong>
+              <span id="maintenance-banner-meta">-</span>
+            </div>
+            <button id="btn-maintenance-clear" class="btn btn-secondary" type="button">🟢 กลับสู่สถานะปกติ</button>
+          </div>
+
+          <!-- Main Bot Command Center (Overview + Bots) -->
+          <section id="master-fleet-panel" class="panel glass" data-views="overview bots">
+            <div class="panel-header">
+              <div>
+                <h2>👑 Main Bot Command Center (บอทหลักครบวงจร)</h2>
+                <p class="muted">บอทหลักตัวเดียวควบคุมทุก 92 โมดูลและทุกคำสั่งในเซิร์ฟเวอร์ — กด ⚙️ เพื่อเปิด/ปิดโมดูล หรือจัดการ Token บอทหลักได้ทันที</p>
+              </div>
+              <div class="controls-group">
+                <span id="master-offload-summary" class="pill badge-bot-owned">👑 All-in-One • 0 โมดูล</span>
+                <button id="btn-master-self-cfg" class="btn btn-secondary btn-mini" type="button" title="ตั้งค่า/ลบ Token บอทหลัก">⚙️ ตั้งค่าบอทหลัก</button>
+              </div>
+            </div>
+            <div id="master-squad-grid" class="master-squad-grid">
+              <div id="master-self-card" class="worker-card master-lead-card"></div>
+            </div>
+          </section>
+
+          <!-- Overview 3-Column Bento Grid -->
+          <section id="overview-bento" class="overview-bento" data-views="overview">
+            <div id="ov-music-card" class="panel glass bento-card">
+              <div class="bento-head">
+                <strong>🎵 Live Music Player &amp; Voice</strong>
+                <span id="ov-music-worker-pill" class="pill badge-bot-owned">Ready</span>
+              </div>
+              <div id="ov-music-track" class="ov-music-track">
+                <span class="muted">ยังไม่มีเพลงที่กำลังเล่น</span>
+              </div>
+              <div class="music-wave" id="ov-music-wave" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="ov-music-transport">
+                <button type="button" class="btn btn-secondary btn-mini" data-ov-music="previous">⏮️</button>
+                <button type="button" class="btn btn-primary btn-mini" data-ov-music="pause">⏯️</button>
+                <button type="button" class="btn btn-secondary btn-mini" data-ov-music="skip">⏭️</button>
+                <button type="button" class="btn btn-secondary btn-mini" data-ov-music="loop">🔁</button>
+                <span id="ov-music-eq-pill" class="pill">EQ: Normal</span>
+                <button type="button" class="btn-mini" data-jump-view="audio" style="margin-left:auto;">เปิดเต็ม ↗</button>
+              </div>
+              <div class="embed-row" style="margin-top: 6px;">
+                <input id="ov-music-query" class="input" type="text" placeholder="พิมพ์ชื่อเพลงหรือวางลิงก์แล้วกดเล่น..." />
+                <button id="btn-ov-music-play" class="btn btn-primary btn-mini" type="button">▶️</button>
+              </div>
+            </div>
+
+            <div id="ov-security-card" class="panel glass bento-card">
+              <div class="bento-head">
+                <strong>🛡️ Security Shield &amp; Quick Toggles</strong>
+                <button type="button" class="btn-mini" data-jump-view="security">ดูทั้งหมด ↗</button>
+              </div>
+              <div class="ov-sec-rows">
+                <div class="ov-sec-row">
+                  <span>🛡️ Raid Protection</span>
+                  <strong id="ov-shield-active" class="pill pill-on">0 / 15</strong>
+                </div>
+                <div class="ov-sec-row">
+                  <span>📸 Permission Snapshot</span>
+                  <span id="ov-snapshot-status" class="muted">พร้อมใช้งาน</span>
+                </div>
+                <div class="ov-sec-row">
+                  <span>⚡ Event Loop Lag</span>
+                  <strong id="ov-loop-lag" class="muted">- ms</strong>
+                </div>
+                <label class="ov-sec-row">
+                  <span>🚫 Anti-Spam Protection</span>
+                  <input id="ov-toggle-spam" type="checkbox" class="ov-switch-cb" />
+                </label>
+                <label class="ov-sec-row">
+                  <span>🔒 Server Lockdown Mode</span>
+                  <input id="ov-toggle-lockdown" type="checkbox" class="ov-switch-cb" />
+                </label>
+              </div>
+            </div>
+
+            <div id="ov-quick-card" class="panel glass bento-card">
+              <div class="bento-head">
+                <strong>🧩 Quick Modules &amp; Commands</strong>
+                <button type="button" class="btn-mini" data-jump-view="modules">92 โมดูล ↗</button>
+              </div>
+              <div id="ov-quick-modules" class="ov-quick-modules-grid"></div>
+              <div class="ov-slash-wrap">
+                <span class="muted" style="font-size:0.75rem; display:block; margin-bottom:6px;">Slash Commands</span>
+                <div id="ov-slash-chips" class="ov-slash-chips"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Bot Server Sync & Plug-and-Play (Bots View) -->
+          <section class="panel glass controls-bar" data-views="bots">
+            <div class="controls-group">
+              <button id="btn-update-stats" class="btn btn-secondary">📊 อัปเดตสถิติ Discord</button>
+              <button id="btn-sync-channels" class="btn btn-secondary">🔗 ซิงค์ห้องเริ่มต้น</button>
+            </div>
+            <div class="controls-group">
+              <button id="btn-all-on" class="btn btn-success-outline">🟢 เปิดทั้งหมด</button>
+              <button id="btn-all-off" class="btn btn-danger-outline">🔴 ปิดทั้งหมด</button>
+            </div>
+          </section>
+
+          <!-- Plug and Play -->
+          <section class="panel glass" data-views="bots">
+        <div class="panel-header">
+          <div>
+            <h2>🔌 Plug &amp; Play Setup (ผูกห้อง &amp; หมวดหมู่ของเจ้าของได้)</h2>
+            <p class="muted">เลือกโมดูลแล้วเลือกหมวดหมู่/แชนแนล หรือวาง Channel ID / Category ID ที่เจ้าของเซิร์ฟเวอร์สร้างเอง — ห้องที่เจ้าของสร้างจะถูกป้องกัน [ห้ามลบเด็ดขาด]</p>
+          </div>
+        </div>
+        <div class="plug-form">
+          <select id="plug-module" class="input"></select>
+          <select id="plug-channel-select" class="input">
+            <option value="">-- ใช้ห้องค่าเริ่มต้น / เลือกห้องหรือหมวดหมู่ --</option>
+          </select>
+          <input id="plug-channel-uid" class="input" type="text" placeholder="วาง Channel ID หรือ Category ID (เว้นว่าง = ค่าเริ่มต้น)" />
+          <button id="btn-plug" class="btn btn-primary">⚡ เชื่อมต่อ (Plug)</button>
+          <button id="btn-unplug" class="btn btn-danger-outline">🔌 ถอดออก (Unplug)</button>
+        </div>
+        <div id="plug-progress-wrap" class="progress-wrap" hidden>
+          <div class="progress-track">
+            <div id="plug-progress-bar" class="progress-bar" style="width: 0%"></div>
+          </div>
+          <div class="progress-meta">
+            <span id="plug-progress-text">กำลังเตรียมความพร้อม...</span>
+            <strong id="plug-progress-percent">0%</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Settings Panel -->
+      <details id="quick-settings-panel" class="panel glass quick-settings" data-views="settings" open>
+        <summary class="quick-summary">
+          <div>
+            <h2>⚡ ตั้งค่าด่วนระบบสำคัญ (Quick Settings)</h2>
+            <p class="muted">ปรับค่าระบบที่ใช้บ่อยได้ทันทีโดยไม่ต้องค้นหาในการ์ดระบบทั้งหมด (กดแถบนี้เพื่อพับ/กางได้)</p>
+          </div>
+          <span class="pill pill-on">คลิกเพื่อพับ / กาง</span>
+        </summary>
+        <div class="quick-grid">
+          <form id="qs-opensource-form" class="quick-card">
+            <div class="quick-card-head">
+              <strong>📦 Open Source รายโมดูล (DM)</strong>
+              <label class="switch" title="เปิด/ปิดระบบแจก Open Source">
+                <input id="qs-os-enabled" type="checkbox" />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <label class="cfg-label" for="qs-os-credit">ชื่อผู้พัฒนาที่แนบในโค้ด</label>
+            <input id="qs-os-credit" class="input" type="text" placeholder="เช่น Yume Network" maxlength="80" />
+            <label class="cfg-label" for="qs-os-cats">หมวดโมดูลที่เปิดให้ขอรับ</label>
+            <select id="qs-os-cats" class="input">
+              <option value="all">ทั้งหมด (Core + Shield)</option>
+              <option value="core">เฉพาะ Core Functions</option>
+              <option value="shield">เฉพาะ Raid Shield</option>
+            </select>
+            <label class="cfg-label" for="qs-os-note">หมายเหตุใน DM</label>
+            <input id="qs-os-note" class="input" type="text" placeholder="หมายเหตุแนบในข้อความ DM..." maxlength="500" />
+            <div class="quick-card-foot">
+              <span id="qs-os-history" class="muted">ส่งทาง DM ล่าสุด: 0 รายการ</span>
+              <button class="btn btn-primary" type="submit">💾 บันทึก</button>
+            </div>
+          </form>
+
+          <form id="qs-botstatus-form" class="quick-card">
+            <div class="quick-card-head">
+              <strong>🟣 สถานะบอต &amp; การ์ดสด</strong>
+              <label class="switch" title="เปิด/ปิดสถานะบอต">
+                <input id="qs-bs-enabled" type="checkbox" />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <div class="quick-presets">
+              <button type="button" class="btn-mini" data-bs-preset="streaming">🎬 Streaming หมุนข้อความ</button>
+              <button type="button" class="btn-mini" data-bs-preset="watching">👀 Watching สมาชิก</button>
+              <button type="button" class="btn-mini" data-bs-preset="playing">🎮 Playing Yume</button>
+            </div>
+            <label class="cfg-label" for="qs-bs-channel">ห้องแสดงการ์ดสถานะสด</label>
+            <select id="qs-bs-channel" class="input">
+              <option value="">-- ไม่ส่งการ์ดสถานะสด --</option>
+            </select>
+            <label class="cfg-label" for="qs-bs-state">ข้อความรายละเอียดสถานะ</label>
+            <input id="qs-bs-state" class="input" type="text" placeholder="👥 {members} สมาชิก • {guild}" maxlength="128" />
+            <div class="quick-card-foot">
+              <button type="button" class="btn-mini" data-open-cfg="bot_status">⚙️ ตั้งค่าละเอียด</button>
+              <button class="btn btn-primary" type="submit">💾 บันทึก</button>
+            </div>
+          </form>
+
+          <form id="qs-auth-form" class="quick-card">
+            <div class="quick-card-head">
+              <strong>🔑 รหัสเข้าหน้า Dashboard</strong>
+              <label class="switch" title="เปิด/ปิดล็อกรหัส Dashboard">
+                <input id="qs-auth-enabled" type="checkbox" />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <label class="cfg-label" for="qs-auth-passcode">รหัสผ่านใหม่ (อย่างน้อย 5 ตัวอักษร)</label>
+            <div class="embed-row">
+              <input id="qs-auth-passcode" class="input" type="password" placeholder="กรอกรหัสอย่างน้อย 5 ตัว..." minlength="5" maxlength="128" />
+              <button id="qs-auth-toggle-vis" class="btn btn-secondary" type="button" title="แสดง/ซ่อนรหัส">👁️</button>
+            </div>
+            <p class="muted">บันทึกแล้วใช้งานได้ทันทีโดยไม่ต้องแก้ไฟล์ .env</p>
+            <div class="quick-card-foot">
+              <span class="muted">โมดูล: dashboard_auth</span>
+              <button class="btn btn-primary" type="submit">💾 ตั้งรหัส</button>
+            </div>
+          </form>
+
+          <form id="qs-cleanup-form" class="quick-card">
+            <div class="quick-card-head">
+              <strong>⚡ ตั้งค่าลัด &amp; ลบข้อความบอท</strong>
+              <label class="switch" title="เปิด/ปิดลบข้อความตอบกลับอัตโนมัติ">
+                <input id="qs-cleanup-enabled" type="checkbox" />
+                <span class="slider"></span>
+              </label>
+            </div>
+            <label class="cfg-label" for="qs-cleanup-delay">เวลาลบข้อความสั้นของบอท (นาที)</label>
+            <input id="qs-cleanup-delay" class="input" type="number" min="1" max="1440" />
+            <div class="quick-presets">
+              <button type="button" class="btn-mini" data-open-cfg="welcome">👋 ต้อนรับ (welcome)</button>
+              <button type="button" class="btn-mini" data-open-cfg="verify">✅ ยืนยันตัวตน (verify)</button>
+              <button type="button" class="btn-mini" data-open-cfg="spam_protection">🛡️ กันสแปม (spam)</button>
+              <button type="button" class="btn-mini" data-open-cfg="auto_backup_snapshot">💾 Snapshot</button>
+            </div>
+            <div class="quick-card-foot">
+              <span class="muted">เปิดตั้งค่าเร็วจากปุ่มด้านบน</span>
+              <button class="btn btn-primary" type="submit">💾 บันทึก</button>
+            </div>
+          </form>
+        </div>
+      </details>
+
+      <!-- Embed Builder & Backup Tools -->
+      <section class="panel glass" data-views="commands">
+        <div class="panel-header">
+          <div>
+            <h2>🎨 Embed Builder UI</h2>
+            <p class="muted">สร้างการ์ด Embed แล้วส่งเข้าห้อง Discord ได้ทันทีจากหน้าเว็บ</p>
+          </div>
+        </div>
+        <form id="embed-builder-form" class="embed-form">
+          <div class="embed-row">
+            <select id="embed-channel" class="input" required></select>
+            <input id="embed-color" class="input" type="color" value="#6366f1" title="สีขอบ Embed" style="width: 58px; padding: 4px;" />
+          </div>
+          <input id="embed-title" class="input" type="text" placeholder="หัวข้อ Embed..." maxlength="256" />
+          <textarea id="embed-desc" class="input" rows="3" placeholder="เนื้อหา Embed..."></textarea>
+          <div class="embed-row">
+            <input id="embed-footer" class="input" type="text" placeholder="Footer (ไม่บังคับ)" maxlength="200" />
+            <button class="btn btn-primary" type="submit">📤 ส่ง Embed</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="tools-grid" data-views="settings">
+        <div class="panel glass">
+          <div class="panel-header">
+            <div>
+              <h2>🗄️ สำรอง กู้คืน และล้างข้อมูล</h2>
+              <p class="muted">สร้าง Snapshot ข้อมูลทั้งหมด กู้คืน หรือส่งออกประวัติ Audit</p>
+            </div>
+          </div>
+          <div class="controls-group" style="margin-bottom: 12px;">
+            <button id="btn-backup-create" class="btn btn-primary">💾 สร้าง Snapshot</button>
+            <button id="btn-backup-prune" class="btn btn-secondary">🧹 ล้างประวัติเก่า</button>
+            <a class="btn btn-secondary" href="/api/audit/export?format=csv" download>📥 Export CSV</a>
+          </div>
+          <div class="embed-row">
+            <select id="backup-select" class="input">
+              <option value="">-- เลือกไฟล์ Snapshot --</option>
+            </select>
+            <button id="btn-backup-restore" class="btn btn-danger-outline">♻️ กู้คืน Snapshot</button>
+          </div>
+        </div>
+
+        <div class="panel glass">
+          <div class="panel-header">
+            <div>
+              <h2>🔧 สถานะปิดปรับปรุง &amp; อัปเดตระบบ</h2>
+              <p class="muted">แจ้งสถานะปิดปรับปรุงบอท กำลังอัปเดต หรือเพิ่มระบบใหม่บน Discord และหน้าเว็บ</p>
+            </div>
+          </div>
+          <form id="maintenance-form" class="embed-form">
+            <div class="embed-row">
+              <select id="maintenance-mode" class="input">
+                <option value="normal">🟢 ปกติ (Normal)</option>
+                <option value="maintenance">🔧 ปิดปรับปรุงระบบ (Maintenance)</option>
+                <option value="updating">🔄 กำลังอัปเดต / เพิ่มระบบใหม่</option>
+                <option value="updated">✨ อัปเดตระบบเรียบร้อยแล้ว</option>
+              </select>
+              <input id="maintenance-version" class="input" type="text" placeholder="เวอร์ชัน (เช่น v2.4)" maxlength="40" style="max-width: 150px;" />
+            </div>
+            <input id="maintenance-title" class="input" type="text" placeholder="หัวข้อ เช่น ปรับปรุงระบบฐานข้อมูล SQLite..." maxlength="120" />
+            <textarea id="maintenance-message" class="input" rows="2" placeholder="รายละเอียดเพิ่มเติมที่ต้องการแสดง..." maxlength="600"></textarea>
+            <div class="embed-row maintenance-options">
+              <label class="auto-refresh"><input id="maintenance-block" type="checkbox" checked /><span>ระงับคำสั่งสมาชิกตอนปิดปรับปรุง</span></label>
+              <label class="auto-refresh"><input id="maintenance-announce" type="checkbox" /><span>ส่งประกาศเข้าห้อง Discord</span></label>
+              <button class="btn btn-primary" type="submit">💾 บันทึกสถานะ</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Channel Guard & Accounts Manager -->
+      <div id="accounts-panel" class="panel glass" data-views="security settings">
+        <div class="panel-header">
+          <div>
+            <h2>👥 สมาชิก &amp; สิทธิ์เข้า Dashboard <span id="users-pending-badge" class="pill pill-off" hidden>รออนุมัติ 0</span></h2>
+            <p class="muted">จัดการสิทธิ์ผู้เข้าหน้าเว็บด้วย SQLite — อนุมัติคำขอ Discord / Google / Local และเชื่อมต่อบัญชีของตัวเอง</p>
+          </div>
+        </div>
+        <div id="my-account-box" class="my-account-box">
+          <span class="muted">กำลังตรวจสอบบัญชี...</span>
+        </div>
+        <div id="users-list" class="users-list">
+          <p class="muted">ยังไม่มีบัญชีผู้ใช้ที่ลงทะเบียน</p>
+        </div>
+      </div>
+
+      <div id="channel-guard-panel" class="panel glass" data-views="logs">
+          <div class="panel-header">
+            <div>
+              <h2>🔎 สแกนเซิร์ฟเวอร์ &amp; 🛡️ ลบแบบเลือกได้ (Policy A)</h2>
+              <p class="muted">สแกนหมวดหมู่ แชนแนล และยศทั้งหมด • ติ๊กเลือกได้ทีละหลายรายการ (ล็อกของเจ้าของจนกว่าเจ้าของจะปลดล็อก)</p>
+            </div>
+            <button id="btn-scan-refresh" class="btn btn-secondary btn-mini" type="button">🔄 สแกนใหม่</button>
+          </div>
+          <div id="channel-inventory-summary" class="inventory-summary"></div>
+
+          <div class="scanner-toolbar">
+            <div class="scanner-tabs" role="tablist" aria-label="ประเภทโครงสร้างเซิร์ฟเวอร์">
+              <button type="button" class="scanner-tab is-active" data-scan-tab="channels">💬 แชนแนล (<span id="scan-count-channels">0</span>)</button>
+              <button type="button" class="scanner-tab" data-scan-tab="categories">📂 หมวดหมู่ (<span id="scan-count-categories">0</span>)</button>
+              <button type="button" class="scanner-tab" data-scan-tab="roles">🎭 ยศ (<span id="scan-count-roles">0</span>)</button>
+            </div>
+            <div class="scanner-filters">
+              <input id="scan-search-input" class="input scanner-search" type="search" placeholder="ค้นหาชื่อหรือ ID..." />
+              <select id="scan-filter-select" class="input scanner-filter-sel">
+                <option value="all">ทั้งหมด</option>
+                <option value="bot">🤖 เฉพาะที่บอทสร้าง</option>
+                <option value="unused">🫧 ว่าง / ไม่ได้ใช้งาน</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="scanner-actions-bar">
+            <div class="scanner-select-tools">
+              <button id="btn-scan-select-bot" class="btn-mini" type="button">☑️ ติ๊กทั้งหมดที่ลบได้ในหน้านี้</button>
+              <button id="btn-scan-clear" class="btn-mini" type="button">ล้างที่ติ๊ก (<span id="scan-selected-count">0</span>)</button>
+              <label id="scan-owner-unlock-wrap" class="scanner-owner-toggle" title="เฉพาะ Owner: ปลดล็อกให้ติ๊กลบของเจ้าของเดิมได้">
+                <input id="scan-owner-mode-toggle" type="checkbox" />
+                <span>🔓 โหมดเจ้าของเซิร์ฟ (ปลดล็อกของเดิม)</span>
+              </label>
+            </div>
+            <button id="btn-scan-delete-selected" class="btn btn-danger-outline btn-mini" type="button" disabled>🗑️ ลบที่ติ๊ก (<span id="scan-selected-btn-count">0</span>)</button>
+          </div>
+
+          <div id="channel-inventory-list" class="inventory-list">
+            <p class="muted">รอข้อมูลโครงสร้างจากเซิร์ฟเวอร์...</p>
+          </div>
+        </div>
+
+      <!-- Live Music Controller & Extra Security Monitor -->
+      <div id="music-controller-panel" class="panel glass" data-views="audio">
+          <div class="panel-header">
+            <div>
+              <h2>🎵 Live Music &amp; Radio Controller</h2>
+              <p class="muted">เปิดเพลง YouTube/Playlist, Spotify/SoundCloud, วิทยุ 24/7, เอฟเฟกต์ EQ และคุมคิวจากหน้าเว็บแบบเรียลไทม์</p>
+            </div>
+            <span id="music-status-pill" class="pill pill-off">⏹️ Idle</span>
+          </div>
+
+          <div class="embed-form">
+            <div class="embed-row">
+              <select id="music-voice-select" class="input">
+                <option value="">-- เลือกห้องเสียง (หรือใช้ห้องที่มีคนอยู่) --</option>
+              </select>
+              <select id="music-filter-select" class="input" style="max-width: 195px;" title="เอฟเฟกต์เสียง FFmpeg">
+                <option value="normal">🎛️ EQ: ปกติ</option>
+                <option value="bassboost">🎛️ Bass Boost</option>
+                <option value="nightcore">🎛️ Nightcore</option>
+                <option value="8d">🎛️ 8D Surround</option>
+                <option value="lofi">🎛️ Lo-Fi Warm</option>
+                <option value="karaoke">🎛️ Karaoke</option>
+              </select>
+            </div>
+            <div class="embed-row">
+              <input id="music-query-input" class="input" type="text" placeholder="วางลิงก์ YouTube / Playlist / Spotify / SoundCloud หรือพิมพ์ชื่อเพลง..." />
+              <button id="btn-music-play" class="btn btn-primary" type="button">▶️ เล่น / เข้าคิว</button>
+            </div>
+            <div class="embed-row">
+              <select id="music-radio-select" class="input"></select>
+              <button id="btn-music-radio" class="btn btn-secondary" type="button">📻 เปิดวิทยุ 24/7</button>
+            </div>
+          </div>
+
+          <div id="music-now-playing" class="music-now-card">
+            <span class="muted">ยังไม่มีเพลงที่กำลังเล่นอยู่</span>
+          </div>
+
+          <div class="music-controls-row">
+            <button type="button" class="btn-mini" data-music-action="previous">⏮️ ก่อนหน้า</button>
+            <button type="button" class="btn-mini" data-music-action="pause">⏯️ พัก/เล่นต่อ</button>
+            <button type="button" class="btn-mini" data-music-action="skip">⏭️ ข้าม</button>
+            <button type="button" class="btn-mini" data-music-action="loop" id="btn-music-loop">🔁 Loop: Off</button>
+            <button type="button" class="btn-mini" data-music-action="shuffle" id="btn-music-shuffle">🔀 Shuffle</button>
+            <button type="button" class="btn-mini" data-music-action="autoplay" id="btn-music-autoplay">✨ AutoPlay</button>
+            <button type="button" class="btn-mini" data-music-action="mode247" id="btn-music-247">🌐 24/7</button>
+            <button type="button" class="btn-mini" data-music-action="loudnorm" id="btn-music-loudnorm">🎚️ Loudnorm</button>
+            <button type="button" class="btn-mini" data-music-action="clear">🧹 ล้างคิว</button>
+            <button type="button" class="btn-mini" data-music-action="stop">⏹️ หยุด</button>
+            <button type="button" class="btn-mini" data-music-action="leave">👋 ออกห้อง</button>
+          </div>
+
+          <div class="embed-row" style="margin-top: 10px;">
+            <label class="cfg-label" for="music-volume-input" style="white-space:nowrap;">🔊 เสียง <span id="music-volume-val">80</span>%</label>
+            <input id="music-volume-input" type="range" min="0" max="200" value="80" style="flex:1;" />
+            <input id="music-seek-input" class="input" type="text" placeholder="กรอ เช่น 1:30" style="max-width: 115px;" />
+            <button id="btn-music-seek" class="btn btn-secondary" type="button">⏩ Seek</button>
+          </div>
+
+          <div id="music-queue-list" class="music-queue-list"></div>
+          <div id="music-top-stats" class="muted" style="margin-top: 8px; font-size: 0.8rem;"></div>
+
+          <form id="music-station-form" class="embed-row" style="margin-top: 10px;">
+            <input id="music-st-key" class="input" type="text" placeholder="รหัสสถานี เช่น chillthai" maxlength="32" style="max-width: 135px;" required />
+            <input id="music-st-title" class="input" type="text" placeholder="ชื่อสถานีวิทยุ..." maxlength="80" required />
+            <input id="music-st-url" class="input" type="url" placeholder="Stream URL (http/https)..." required />
+            <button class="btn btn-secondary" type="submit">+ เพิ่มวิทยุ</button>
+          </form>
+        </div>
+
+        <div id="security-monitor-panel" class="panel glass" data-views="security">
+          <div class="panel-header">
+            <div>
+              <h2>🛡️ Extra Security Shield &amp; High-Performance</h2>
+              <p class="muted">Anti-Nuke ทุก Audit Event, Anti-Rogue Bot, Self-Healing Rollback, CSRF/Brute-Force Lockout &amp; SQLite WAL</p>
+            </div>
+            <button id="btn-sec-snapshot" class="btn btn-secondary" type="button">📸 Snapshot สิทธิ์</button>
+          </div>
+          <div id="sec-summary-pills" class="inventory-summary"></div>
+          <div id="security-events-list" class="users-list">
+            <p class="muted">ยังไม่มีเหตุการณ์ด้านความปลอดภัยที่ถูกบันทึก</p>
+          </div>
+        </div>
+
+      <!-- Modules Grid -->
+      <section class="panel glass" data-views="modules">
+        <div class="panel-header modules-header">
+          <div class="tabs">
+            <button class="tab active" data-filter="all">ทั้งหมด (<span id="count-all">0</span>)</button>
+            <button class="tab" data-filter="core">🧩 Core Functions (<span id="count-core">0</span>)</button>
+            <button class="tab" data-filter="shield">🛡️ Raid Shield (<span id="count-shield">0</span>)</button>
+          </div>
+          <div class="filters-row">
+            <select id="group-filter" class="input">
+              <option value="all">หมวดย่อยทั้งหมด</option>
+            </select>
+            <select id="status-filter" class="input">
+              <option value="all">สถานะทั้งหมด</option>
+              <option value="enabled">🟢 เปิดใช้งานอยู่</option>
+              <option value="disabled">🔴 ปิดอยู่</option>
+              <option value="configurable">⚙️ ตั้งค่าได้</option>
+            </select>
+            <input id="search-input" class="input search-input" type="search" placeholder="🔍 ค้นหาชื่อระบบ หรือ ID..." />
+          </div>
+        </div>
+        <div id="modules-grid" class="modules-grid"></div>
+      </section>
+
+      <!-- Slash Commands List -->
+      <section class="panel glass" data-views="commands">
+        <div class="panel-header">
+          <div>
+            <h2>⚡ Slash Commands (<span id="count-commands">0</span> คำสั่ง)</h2>
+            <p class="muted">รายการคำสั่ง Discord ที่ลงทะเบียนและซิงค์ตรงกับบอท Yume Network</p>
+          </div>
+          <span class="pill pill-on">🟢 ซิงค์แล้ว</span>
+        </div>
+        <div id="commands-grid" class="modules-grid"></div>
+      </section>
+
+      <!-- System Updates & Recent Audit Feed -->
+      <section class="feeds-grid" data-views="logs">
+        <section class="panel glass">
+          <div class="panel-header">
+            <div>
+              <h2>🆕 ประวัติการปรับปรุง / เพิ่ม / ถอดระบบ</h2>
+              <p class="muted">อัปเดตหน้าบอร์ดอัตโนมัติทุกครั้งที่มีการเพิ่ม ถอด หรือปรับปรุงระบบใน SQLite</p>
+            </div>
+          </div>
+          <div id="system-updates-list" class="audit-list">
+            <p class="muted">ยังไม่มีบันทึกการเปลี่ยนแปลงระบบ</p>
+          </div>
+        </section>
+
+        <section class="panel glass">
+          <div class="panel-header">
+            <div>
+              <h2>📜 ประวัติการจัดการโมดูลล่าสุด</h2>
+              <p class="muted">บันทึกการเปิด-ปิด, Plug/Unplug, ปรับแต่ง Config, สำรองข้อมูล และ Lockdown แบบเรียลไทม์</p>
+            </div>
+          </div>
+          <div id="audit-list" class="audit-list">
+            <p class="muted">ยังไม่มีประวัติการทำงาน</p>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span id="footer-version">Yume Sanctuary • Modular Plug and Play v2.5 • พัฒนาโดยทีม Yume Network</span>
+        <span>อัปเดตล่าสุด: <strong id="last-updated">-</strong></span>
+      </footer>
+        </div>
+      </div>
+    </div>
+
+    <!-- Master Bot Token & Modules Config Modal -->
+    <div id="master-token-modal" class="modal-backdrop" hidden>
+      <div class="modal-card glass modal-card-wide" role="dialog" aria-modal="true" aria-labelledby="master-cfg-title">
+        <div class="modal-header">
+          <div>
+            <h3 id="master-cfg-title">👑 ตั้งค่าบอทหลัก &amp; เปิด/ปิดโมดูล (Main Bot)</h3>
+            <p id="master-cfg-subtitle" class="muted"></p>
+          </div>
+          <button id="master-cfg-close" class="btn btn-secondary" type="button">✖️</button>
+        </div>
+        <div class="modal-tabs-bar">
+          <button type="button" class="scanner-tab is-active" data-master-tab="modules">🧩 เปิด/ปิดโมดูล (<span id="master-mod-enabled-count">0</span>)</button>
+          <button type="button" class="scanner-tab" data-master-tab="token">🔑 Token &amp; ลบ Token บอทหลัก</button>
+        </div>
+        <form id="master-cfg-form" class="modal-form-shell">
+          <div class="modal-body">
+            <div id="master-cfg-alert" class="modal-inline-alert" hidden></div>
+
+            <div id="master-tab-panel-modules">
+              <div class="scanner-toolbar" style="margin-bottom: 8px;">
+                <input id="master-mod-search" class="input scanner-search" type="search" placeholder="🔍 ค้นหาโมดูลของบอทหลัก..." />
+                <span class="muted" style="font-size:0.78rem;">กดสวิตช์เปิด/ปิดแต่ละโมดูลได้ทันที</span>
+              </div>
+              <div id="master-modules-checklist" class="worker-mod-checklist"></div>
+            </div>
+
+            <div id="master-tab-panel-token" hidden>
+              <div class="embed-row" style="margin-bottom: 6px;">
+                <input id="master-cfg-token" class="input" type="password" autocomplete="new-password" placeholder="วาง Discord Bot Token ใหม่ของบอทหลัก (เว้นว่างไว้ = ใช้ Token เดิม)" />
+                <button id="btn-master-toggle-token" class="btn btn-secondary btn-mini" type="button" title="แสดง/ซ่อน Token เพื่อตรวจสอบ">👁️</button>
+                <button id="btn-master-clear-token" class="btn btn-danger-outline btn-mini" type="button" hidden>🗑️ ลบ Token บอทหลัก</button>
+              </div>
+              <p id="master-cfg-token-hint" class="muted" style="font-size: 0.78rem; margin-bottom: 8px;"></p>
+
+              <div class="worker-cmd-preview">
+                ℹ️ การแก้ไขหรือลบ Token บอทหลักจะอัปเดตค่า <code>DISCORD_TOKEN</code> ในไฟล์ <code>.env</code> อย่างปลอดภัย — หากลบ Token บอทหลักจะออฟไลน์จาก Discord ชั่วคราวโดยหน้า Web Dashboard ยังเปิดให้กลับมาใส่ Token ใหม่ได้ตลอดเวลา
+              </div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button id="master-cfg-cancel" class="btn btn-secondary" type="button">ปิด / ยกเลิก</button>
+            <div id="master-token-footer-actions" class="controls-group">
+              <button id="master-cfg-save" class="btn btn-secondary" type="submit">💾 บันทึก</button>
+              <button id="master-cfg-save-restart" class="btn btn-primary" type="button">💾 บันทึก &amp; 🔄 รีสตาร์ตบอทหลัก</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Batch Delete Confirm Modal -->
+    <div id="scan-delete-modal" class="modal-backdrop" hidden>
+      <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="scan-delete-title">
+        <div class="modal-header">
+          <div>
+            <h3 id="scan-delete-title">⚠️ ยืนยันการลบรายการที่ติ๊กเลือก</h3>
+            <p id="scan-delete-subtitle" class="muted"></p>
+          </div>
+          <button id="scan-delete-close" class="btn btn-secondary" type="button">✖️</button>
+        </div>
+        <div class="modal-body">
+          <label id="scan-delete-children-wrap" class="scanner-owner-toggle" style="margin-bottom: 10px;" hidden>
+            <input id="scan-delete-children-check" type="checkbox" />
+            <span>🔥 หากมีหมวดหมู่ที่เลือก ให้ลบห้องลูกข้างในหมวดหมู่นั้นด้วย (ถ้าไม่ติ๊ก จะย้ายห้องลูกออกมาก่อนลบหมวด)</span>
+          </label>
+          <div id="scan-delete-preview-list" class="scanner-preview-list"></div>
+        </div>
+        <div class="modal-footer">
+          <button id="scan-delete-cancel" class="btn btn-secondary" type="button">ยกเลิก</button>
+          <button id="scan-delete-confirm" class="btn btn-danger" type="button">🗑️ ยืนยันลบถาวร</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Module Config Modal -->
+    <div id="config-modal" class="modal-backdrop" hidden>
+      <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="config-modal-title">
+        <div class="modal-header">
+          <div>
+            <h3 id="config-modal-title">⚙️ ตั้งค่าโมดูล</h3>
+            <p id="config-modal-subtitle" class="muted"></p>
+          </div>
+          <button id="config-modal-close" class="btn btn-secondary" type="button">✖️</button>
+        </div>
+        <form id="config-modal-form" class="modal-body"></form>
+        <div class="modal-footer">
+          <button id="config-modal-reset" class="btn btn-danger-outline" type="button">↺ คืนค่าเริ่มต้น</button>
+          <div class="controls-group">
+            <button id="config-modal-cancel" class="btn btn-secondary" type="button">ยกเลิก</button>
+            <button id="config-modal-save" class="btn btn-primary" type="submit" form="config-modal-form">💾 บันทึกการตั้งค่า</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside id="dashboard-tour" class="tour-card glass" hidden role="dialog" aria-labelledby="tour-title" aria-describedby="tour-description">
+      <button id="tour-close" class="tour-close" type="button" aria-label="ปิดคู่มือ">×</button>
+      <div class="tour-mascot-wrap">
+        <img class="tour-mascot" src="/assets/yume-guide.jpg" alt="Yume ไกด์แนะนำการใช้ Dashboard" />
+        <span class="tour-mascot-caption">Yume • คู่มือฤดูหนาว</span>
+      </div>
+      <div class="tour-copy">
+        <div class="tour-kicker"><span id="tour-step-count">ขั้นตอน 1 / 6</span><span>❄️</span></div>
+        <h2 id="tour-title">ยินดีต้อนรับ!</h2>
+        <p id="tour-description"></p>
+        <div id="tour-progress" class="tour-progress" aria-hidden="true"></div>
+        <div class="tour-actions">
+          <div class="tour-actions-left">
+            <button id="tour-skip" class="btn btn-secondary" type="button">ข้ามคู่มือ</button>
+            <button id="tour-auto" class="btn btn-secondary tour-auto-btn" type="button" aria-pressed="false">⏩ เลื่อนอัตโนมัติ: ปิด</button>
+          </div>
+          <div class="tour-nav">
+            <button id="tour-back" class="btn btn-secondary" type="button">ย้อนกลับ</button>
+            <button id="tour-next" class="btn btn-winter" type="button">ถัดไป →</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div id="toast-container" class="toast-container"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
