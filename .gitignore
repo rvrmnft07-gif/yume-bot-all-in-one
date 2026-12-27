@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.*
+!.env.example
+bots/*.env
+!bots/*.env.example
+data/backups/
+*.tmp
